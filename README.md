@@ -8,7 +8,7 @@ Transcripts and study notes for the YouTube channel
 
 | Path | Contents |
 |------|----------|
-| `transcripts/` | One text file per video, 469 videos in total, about 7.2 million words |
+| `transcripts/` | One text file per video, 478 videos in total, about 7.2 million words |
 | `INDEX.md` | Every video with its length, word count and YouTube link |
 | `index.csv` | Same index as a spreadsheet-friendly file |
 | `docs/` | Published notes site (GitHub Pages) |

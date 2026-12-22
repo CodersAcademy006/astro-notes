@@ -1,6 +1,6 @@
 # Index
 
-466 videos. Minutes, word count and link.
+478 videos. Minutes, word count and link.
 
 | # | Title | Min | Words | Link |
 |---|-------|-----|-------|------|
@@ -470,3 +470,15 @@
 | 464 | होना या करना (Hona Ya Karna) By Brajesh Gautam | 134.6 | 25419 | [watch](https://www.youtube.com/watch?v=R063MtBMJ38) |
 | 465 | ⚡ Dopamine: इच्छा, लत और चेतना का रहस्य / Brajesh Gautam | 105.3 | 20961 | [watch](https://www.youtube.com/watch?v=qlNi_QGErY8) |
 | 466 | 🌿 Be Easy: जीवन को कठिन बनाना बंद करें / Brajesh Gautam | 111.9 | 22974 | [watch](https://www.youtube.com/watch?v=4rEhbbHiNBg) |
+| 467 | EP: 17 ASAP – Numerology Conclusion / अंक ज्योतिष का सार और सम्पूर्ण ज्ञान / Brajesh Gautam | 126.5 | 23937 | [watch](https://www.youtube.com/watch?v=35ZTYtXiSbU) |
+| 468 | EP: 21 ASAP – Rahu Ketu Transit / राहु-केतु का होने वाला गोचर और उसका प्रभाव  / Brajesh Gautam | 121.6 | 24359 | [watch](https://www.youtube.com/watch?v=PYjjcrlr3z8) |
+| 469 | EP: 16 ASAP – Introduction to Numerology / अंक ज्योतिष का परिचय / Brajesh Gautam | 113.2 | 22292 | [watch](https://www.youtube.com/watch?v=drcbqjwieNg) |
+| 470 | EP: 15 ASAP – The Significance of Threads and Colors / धागे व रंगों का महत्व / Brajesh Gautam | 139.7 | 26787 | [watch](https://www.youtube.com/watch?v=k791Avfh3VU) |
+| 471 | EP: 14 ASAP – Magic of Threads (धागों का जादू) / Brajesh Gautam | 141.0 | 28526 | [watch](https://www.youtube.com/watch?v=uxrX0eEMS4o) |
+| 472 | The Art of Leaving (छोड़ देने की कला) By Brajesh Gautam | 132.0 | 25094 | [watch](https://www.youtube.com/watch?v=MRQ1mYAu5B8) |
+| 473 | Follow / Discover a New Perspective on Life / Brajesh Gautam (1 August 2021) | 112.3 | 22868 | [watch](https://www.youtube.com/watch?v=8mf_6n1llY8) |
+| 474 | Mind, Manifestation & Commands / Spiritual Insights by Brajesh Gautam in Montreal | 56.8 | 10092 | [watch](https://www.youtube.com/watch?v=EBxCTz9cAb8) |
+| 475 | Ask, Explore & Understand / Spiritual Q&A with Brajesh Gautam in Toronto | 92.4 | 16622 | [watch](https://www.youtube.com/watch?v=uhYOXeKFuLw) |
+| 476 | Karma, Astrology & the Universe / Spiritual Talk in San Francisco (California) / Brajesh Gautam | 63.8 | 11274 | [watch](https://www.youtube.com/watch?v=0L6tdBCOIl8) |
+| 477 | आध्यात्मिकता के भ्रम और वास्तविकता / God, Hypnosis & Self-Realization / Vancouver / Brajesh Gautam | 94.0 | 17032 | [watch](https://www.youtube.com/watch?v=QA-g2qzsNvY) |
+| 478 | Religion or Spirituality? Understanding Astrology & Consciousness / Ottawa / Brajesh Gautam | 80.0 | 14632 | [watch](https://www.youtube.com/watch?v=XJKVNIk8NG0) |

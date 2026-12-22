@@ -4,7 +4,7 @@ Study-notes site built from raw YouTube transcripts of the channel "The Anchor O
 
 ## Source of truth: the raw transcripts
 
-- `transcripts/` holds 466 untouched `.txt` files, one per video. Never edit them. Notes must be written from these files, read in full.
+- `transcripts/` holds 478 untouched `.txt` files, one per video. Never edit them. Notes must be written from these files, read in full.
 - File name ends with the YouTube video id in brackets: `... [qCGLzTPuf_8].txt`. Names contain Hindi, spaces, `#` and emoji, so always look files up by video id (`ls transcripts | grep 'qCGLzTPuf_8'`) or through the manifests below.
 - Layout of each file: line 1 title, line 2 URL, line 3 duration, line 4 source (YouTube auto-captions or Whisper), then lines like `[HH:MM:SS] text`. Captions are noisy. Omit or hedge anything garbled. Never guess a Hindi term.
 - `INDEX.md` / `index.csv`: every video with minutes, words, link.
