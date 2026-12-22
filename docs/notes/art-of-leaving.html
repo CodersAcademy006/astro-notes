@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Art of Leaving: Complete Notes</title>
+<meta name="description" content="Notes on The Art of Leaving (Chhod Dene Ki Kala) by Brajesh Gautam: acceptance, forgiveness, thought and feeling, manifestation, stories, practices and Q&A, with video timestamps.">
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--mute:#6e6e73;--line:#e5e5ea;--card:#f5f5f7;--accent:#0a60d0;--warn:#fff6e5;--warnline:#f0c36d;--prob:#c4362b;--why:#8a6a1c;--fix:#1a7f3c;--bar:rgba(255,255,255,.72)}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--mute:#98989d;--line:#2c2c2e;--card:#1c1c1e;--accent:#5aa2ff;--warn:#2a2210;--warnline:#8a6a1c;--prob:#ff6b60;--why:#e0b653;--fix:#4cd27a;--bar:rgba(0,0,0,.72)}}
+@media (prefers-reduced-transparency:reduce){:root{--bar:var(--bg)}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font:100%/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:5;background:var(--bar);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--line)}
+.bar div{max-width:900px;margin:0 auto;padding:10px 16px;display:flex;justify-content:space-between;gap:12px;font-size:.88rem}
+.bar b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar a{color:var(--accent);text-decoration:none;white-space:nowrap}
+main{max-width:900px;margin:0 auto;padding:32px 16px 96px}
+h1{font-size:clamp(2rem,5.5vw,3rem);line-height:1.06;letter-spacing:-.03em;margin:0 0 8px}
+h2{font-size:1.5rem;line-height:1.2;letter-spacing:-.018em;margin:2.6em 0 .5em;padding-top:.7em;border-top:1px solid var(--line)}
+h3{font-size:1.1rem;letter-spacing:-.008em;margin:1.7em 0 .4em}
+h4{font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;margin:0 0 .35em;color:var(--mute)}
+p,li{font-size:1rem}
+ul{padding-left:1.25em;margin:.4em 0}
+li{margin:.3em 0}
+.sub{color:var(--mute);font-size:1.1rem;margin:0 0 20px}
+.sub2{color:var(--mute);margin:.2em 0 1em}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:18px 0}
+.meta div{background:var(--card);border-radius:12px;padding:10px 14px;font-weight:600}
+.meta b{display:block;font-size:.72rem;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.box,.story{background:var(--card);border-radius:14px;padding:14px 18px;margin:14px 0}
+.box>*:first-child,.story>*:first-child{margin-top:.2em}
+.box>*:last-child,.story>*:last-child{margin-bottom:.2em}
+.box.warn{background:var(--warn);border:1px solid var(--warnline)}
+.story{border-left:3px solid var(--accent)}
+.lead p{font-size:1.15rem;line-height:1.55}
+.op{font-size:.88rem;color:var(--mute);border-left:2px solid var(--warnline);padding-left:10px;margin:.7em 0}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin:14px 0}
+.card{background:var(--card);border-radius:14px;padding:14px 16px;border-top:3px solid var(--line)}
+.card.prob{border-top-color:var(--prob)}.card.prob h4{color:var(--prob)}
+.card.why{border-top-color:var(--why)}.card.why h4{color:var(--why)}
+.card.fix{border-top-color:var(--fix)}.card.fix h4{color:var(--fix)}
+.card p{margin:.3em 0;font-size:.97rem}.card li{font-size:.97rem}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.tablewrap{overflow-x:auto}
+a.ts{font-size:.76rem;color:var(--accent);text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums;background:var(--card);border-radius:6px;padding:1px 6px;margin-left:2px}
+h2 a.ts{font-size:.8rem;vertical-align:middle;font-weight:500}
+nav.toc{columns:2 300px;font-size:.95rem;margin:12px 0}
+nav.toc a{color:var(--accent);text-decoration:none}
+nav.toc div{break-inside:avoid;margin:3px 0}
+.link a{color:var(--accent)}
+.takeaways{counter-reset:k;list-style:none;padding:0}
+.takeaways li{counter-increment:k;display:flex;gap:12px;margin:.6em 0}
+.takeaways li::before{content:counter(k);flex:none;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--accent);color:#fff;font-size:.85rem;font-weight:600;display:flex;align-items:center;justify-content:center;margin-top:.1rem}
+a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:8px 18px;font-weight:600;font-size:.95rem}
+a.btn:active{transform:scale(.97)}
+figure.dg{margin:18px auto;max-width:520px}
+figure.dg svg{width:100%;height:auto;display:block;font:14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif}
+figure.dg text{fill:var(--fg)}
+figure.dg text.lb{fill:var(--mute);font-size:12px}
+figure.dg rect{stroke-width:1.5}
+figure.dg rect.n{fill:var(--card);stroke:var(--line)}
+figure.dg rect.e{fill:none;stroke:var(--line);stroke-dasharray:3 4}
+figure.dg rect.b{fill:var(--card);stroke:var(--accent)}
+figure.dg rect.g{fill:var(--card);stroke:var(--fix)}
+figure.dg rect.r{fill:var(--card);stroke:var(--prob)}
+figure.dg path.n{fill:var(--card);stroke:var(--line)}
+figure.dg .ln{stroke:var(--mute);stroke-width:1.5}
+figure.dg .ahp{fill:var(--mute)}
+figure.dg figcaption{font-size:.85rem;color:var(--mute);margin-top:6px;text-align:center}
+@media print{.bar{display:none}body{background:#fff;color:#000}.card,.box,.story,table{break-inside:avoid}h2{break-after:avoid}a.ts{display:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div><b>The Art of Leaving</b><a href="https://www.youtube.com/watch?v=MRQ1mYAu5B8">Watch the video</a></div></div>
+<main>
+<h1>The Art of Leaving</h1>
+<p class="sub">Complete notes on a talk by Brajesh Gautam, The Anchor Of Life. How to let go, why the mind will not, the sofa image for thoughts, and the night practice.</p>
+<div class="meta">
+<div><b>Video</b>MRQ1mYAu5B8</div>
+<div><b>Length</b>132 min</div>
+<div><b>Language</b>Hindi / Hinglish</div>
+<div><b>Source</b>YouTube auto-captions</div>
+</div>
+<p><a class="btn" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8">Watch the original video</a></p>
+
+<div class="box warn">
+<p><b>How to read these notes.</b> They follow the talk in order and keep its examples, stories and remedies. Every section has timestamps that open the video at that moment, so any claim can be checked against the source.</p>
+<p>These are the speaker's traditional and personal views. Where he gives his own framework or opinion it is marked as such. Gemstones, threads, fasting and similar practices should be decided with a qualified astrologer who has read your full chart. Nothing here is medical, legal or financial advice. Wording is cleaned from machine captions, so Hindi names and terms may differ slightly from the spoken words.</p>
+</div>
+
+<h2 style="border:0;margin-top:1.6em">The talk in brief</h2>
+<ol class="takeaways"><li><div><b>Fighting wastes the energy you need.</b> The opening story: a man changed after a baba simply accepted him, and he then stopped fighting his wife, bank and God.</div></li><li><div><b>The speaker's 12 / 88 model.</b> About 12 percent of life is fixed (his figure). The rest depends on which thoughts you feel.</div></li><li><div><b>Thoughts are guests, the sofa is your attention.</b> The one you seat becomes a feeling, and the body and life build it.</div></li><li><div><b>Control the thought, not the anger.</b> Fighting the mind makes it stronger. Observation has to come before the reaction.</div></li><li><div><b>Think big, leave the how.</b> Two men with a house due: one pictures a bedroom, one a villa. The picture sets the size.</div></li><li><div><b>Night practice.</b> No pillow, navel breath, release people from the mind, hold one wish, sleep.</div></li><li><div><b>Give after about 40.</b> Stages of life say start letting go. The necklace story shows the attitude.</div></li><li><div><b>Opinions and claims are marked.</b> Health, money and astrology remarks are his beliefs, listed in a plain section with cautions.</div></li></ol>
+
+<h2 style="border:0;margin-top:1.4em">Contents</h2>
+<nav class="toc"><div><a href="#problem">1. The problem: why letting go is so hard</a></div><div><a href="#mangeram">2. Story: the unhappy friend and the accepting baba</a></div><div><a href="#energy">3. Energy, fighting and "jugaad"</a></div><div><a href="#munna">4. "Munna" (the mind) and the fixed 12 percent</a></div><div><a href="#forgive">5. Forgiveness: forgive yourself first</a></div><div><a href="#barbarik">6. Story: Barbarik, and the mind that never lets go</a></div><div><a href="#setting">7. "Setting" with the mind: leave what, so the mind lets go</a></div><div><a href="#guru">8. Arjuna and Krishna: who makes the believer?</a></div><div><a href="#sajjan">9. Good person, bad person, saint: his ranking</a></div><div><a href="#sant">10. What a saint asks for, and why a saint does not need to ask</a></div><div><a href="#shared">11. Shared consciousness: pets, plants, loved ones</a></div><div><a href="#sofa">12. Thought, emotion, feeling: the sofa image</a></div><div><a href="#preliving">13. Pre-living and the "unwanted wants"</a></div><div><a href="#body">14. Body, mind and self: who runs what</a></div><div><a href="#stages">15. Life stages: grow, maintain, let go</a></div><div><a href="#feellaw">16. The central rule: what you feel gets built</a></div><div><a href="#freewill">17. Free will and observation: the one control you have</a></div><div><a href="#minds">18. Conscious and subconscious: 10 and 90</a></div><div><a href="#sadhu">19. Story: the sadhu, the lassi and the buffalo</a></div><div><a href="#rice">20. The rice-cooking picture</a></div><div><a href="#qa1">21. Questions: bad deaths, weight, and why he says "sleep"</a></div><div><a href="#sleeping">22. "Do nothing, sleep": the night practice</a></div><div><a href="#pitar">23. Dreams, ancestors and prayer</a></div><div><a href="#qa2">24. Questions: parents, family, and the mind's cleverness</a></div><div><a href="#accept">25. The mind switches sides; acceptance versus self-impressed</a></div><div><a href="#give">26. After 40: give, lend to God, and the necklace story</a></div><div><a href="#love">27. A film as a lesson: love chooses the door</a></div><div><a href="#elec">28. Thought, emotion, feeling: the "physics" version</a></div><div><a href="#attention">29. Attention is energy</a></div><div><a href="#qa3">30. Last questions: dreams, repeat offenders, hard work, small things</a></div><div><a href="#practices">31. Practices the speaker gives, in one place</a></div><div><a href="#astro">32. Astrology claims, traditional remedies and beliefs, in plain terms</a></div><div><a href="#terms">33. Words used in this talk</a></div></nav>
+
+<section id="problem">
+<h2>1. The problem: why letting go is so hard <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=41s">00:00:41</a></h2>
+<div class="lead"><p>This is a talk, not a planet lesson. The speaker says many classes just repeat "leave it, drop it", yet nothing leaves: arguments, thoughts, old grudges and the feeling of "why am I like this?" all stay. The class is meant to show <b>how</b> to let go, and how that links to getting what you want.</p></div>
+<ul>
+<li><b>The loop.</b> Couples replay "you said this 10 years ago, you did that 5 years ago". The same pattern runs for 20 years while people ask how to fix it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=41s">00:00:41</a></li>
+<li><b>"Why am I like this?"</b> He says the film song about it inspired the class: why am I what I am, and why not something else? Very few people become what they dream of. Those who do, he says, are the ones who let the old stain go. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=72s">00:01:12</a></li>
+<li><b>Claim:</b> if you can change this pattern, "your life is in your fist". He ties it to the question "how do I control the mind?" and says the mind does not get controlled. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=103s">00:01:43</a></li>
+<li><b>Three questions for the class:</b> how do we change our life, what is the thin line between pre-living (feeling it in advance) and manifesting, and how do we leave things? Manifesting here means "I wanted it and it happened". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=134s">00:02:14</a></li>
+<li>Some people wish hard and it comes true (shops, buildings, a move abroad). Others "die dreaming", begging daily. He asks how God fulfils anyone, and why the one who does not even go to the temple seems to enjoy life. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=164s">00:02:44</a></li>
+</ul>
+<p class="op">Opinion: the speaker's view is that the beggar-at-the-temple attitude is itself the block. Treat it as his reading, not a rule.</p>
+</section>
+
+<section id="mangeram">
+<h2>2. Story: the unhappy friend and the accepting baba <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=195s">00:03:15</a></h2>
+<div class="story">
+<p>A man, "Makhan" in the telling, meets friends who ask why he looks so happy. He says he met a saint who changed his life. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=195s">00:03:15</a></p>
+<ul>
+<li><b>Before:</b> he disliked his mother, uncle, house, wife, children, job. He always felt "if only it were different". He could not leave them: the child was his own, the wife had bound herself to him, a job is a job. Result: anger, quarrels, no love, money trouble. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=226s">00:03:46</a></li>
+<li><b>He ran away</b> to a baba near a forest, with no mobile. The baba welcomed him lovingly: "come, my child". He thought he would be thrown out once the baba knew how bad he was. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=257s">00:04:17</a></li>
+<li><b>Acceptance.</b> He stayed, grumbled, shouted, refused chores, and the baba just did them himself. After four days he felt: "he has accepted me as I am." He slept late, woke late, and nobody said anything. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=288s">00:04:48</a></li>
+<li><b>Change.</b> Within a month he became orderly. For the first time he found he could like himself. A man who hated himself began to love himself. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=319s">00:05:19</a></li>
+<li>After a month the baba asked why he had come. He complained about his stingy, argumentative wife. The baba said: <b>accept her as she is</b>. The bell rang: he had been accepted, so he could now accept himself, and then her. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=352s">00:05:52</a></li>
+<li><b>Return.</b> He went home. His wife cried and scolded for four days and then forgot it. He enjoyed home food. When the family pushed to send the son abroad, he said "it will happen as God wills". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=383s">00:06:23</a></li>
+</ul>
+</div>
+<p>The moral he draws: <b>"I stopped fighting (un-fighting)."</b> Earlier he fought God, the bank, an uncle who had promised money, and himself. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=445s">00:07:25</a></p>
+</section>
+
+<section id="energy">
+<h2>3. Energy, fighting and "jugaad" <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=475s">00:07:55</a></h2>
+<figure class="dg"><svg viewBox="0 0 420 290" role="img" aria-label="Flowchart: fight, energy leaks, let go, a way opens"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" class="ahp"/></marker></defs><rect x="90" y="8" width="240" height="40" rx="10" class="n"/><text x="210.0" y="33.0" text-anchor="middle"><tspan x="210.0" dy="0">Life is not as you want</tspan></text><line x1="210" y1="48" x2="210" y2="66" class="ln" marker-end="url(#ah)"/><rect x="90" y="66" width="240" height="40" rx="10" class="r"/><text x="210.0" y="91.0" text-anchor="middle"><tspan x="210.0" dy="0">Fight: wife, boss, bank, God, self</tspan></text><line x1="210" y1="106" x2="210" y2="124" class="ln" marker-end="url(#ah)"/><rect x="90" y="124" width="240" height="40" rx="10" class="r"/><text x="210.0" y="140.5" text-anchor="middle"><tspan x="210.0" dy="0">Energy leaks in 4 places</tspan><tspan x="210.0" dy="17">same loop for 20 years</tspan></text><line x1="210" y1="164" x2="210" y2="182" class="ln" marker-end="url(#ah)"/><rect x="90" y="182" width="240" height="40" rx="10" class="b"/><text x="210.0" y="207.0" text-anchor="middle"><tspan x="210.0" dy="0">Beaten down, you finally let go</tspan></text><line x1="210" y1="222" x2="210" y2="240" class="ln" marker-end="url(#ah)"/><rect x="90" y="240" width="240" height="40" rx="10" class="g"/><text x="210.0" y="256.5" text-anchor="middle"><tspan x="210.0" dy="0">Energy gathers, a way opens</tspan><tspan x="210.0" dy="17">(&quot;jugaad&quot; happens)</tspan></text></svg><figcaption>The speaker&#x27;s opening pattern: help tends to arrive after the fighting stops.</figcaption></figure><div class="three">
+<div class="card prob"><h4>Problem</h4><p>Energy is spent on fighting the bank, the wife, relatives, this birth, and God for unfulfilled wishes. Life stays the same for years. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=475s">00:07:55</a></p></div>
+<div class="card why"><h4>Cause (speaker's view)</h4><p>The same life force that keeps us alive is thrown into four places at once. "Energy does not stop": it will do your work if you stop wasting it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=507s">00:08:27</a></p></div>
+<div class="card fix"><h4>Solution</h4><p>Stop fighting. Then the "setting" (jugaad) happens, often the day after you give up. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=538s">00:08:58</a></p></div>
+</div>
+<ul>
+<li>He notes that life usually pushes us to let go only <b>after being beaten</b>. Once it is let go, the work happens, and we then say "God sorted it out". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=507s">00:08:27</a></li>
+<li>Pattern he points to: you decide on an all-out fight with your wife, father or exam, and the next day the paper is easy, the lenders do not call, a doctor says "there is nothing wrong". It looks like a miracle. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=538s">00:08:58</a></li>
+<li>He says to wait: "the thing you gave up usually opens a path". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=568s">00:09:28</a></li>
+</ul>
+</section>
+<section id="munna">
+<h2>4. "Munna" (the mind) and the fixed 12 percent <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=568s">00:09:28</a></h2>
+<p class="sub2">"Munna" is the speaker's pet name for the mind (man). The "12 percent" is his figure for fixed fate that must be lived. These are his framework; the captions here are noisy, so read the numbers as approximate.</p>
+<ul>
+<li><b>The mind acts on its own.</b> He says the mind works independently because about 12 percent of what we carry comes from past lives. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=600s">00:10:00</a></li>
+<li><b>Streaming-series example.</b> A short series where a character loses his memory in an accident, lives eight new years, and then the events of the forgotten years come back to him. He uses it to say we also forget past actions yet they return. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=631s">00:10:31</a></li>
+<li><b>Sanchit karma (stored karma).</b> After the loss of memory, "who remembers? the mind (Munna)". A man you owed money in a past life will become your friend and take it back, with extra if you resist. Others leave you property or set up your business without a visible reason. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=661s">00:11:01</a></li>
+<li><b>Mangeram image.</b> A bird-catcher keeps calling "come, come" without caring who comes, and his catch arrives. A rich man keeps calling wealth the same way. The one who tires after four days and says "God is deaf" gets nothing. Stay constant like a kite string. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=692s">00:11:32</a></li>
+<li><b>First step: accept life as it is.</b> He says our core problem is that life as it is cannot be accepted. Accept, like Mangeram, and the jugaad will happen. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=724s">00:12:04</a></li>
+<li>He says the 12 percent decides the event: marriage, job, house. "What is written will happen." The only game is whether you can accept it, or you rot and cry. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=786s">00:13:06</a></li>
+<li><b>Joy of making versus living.</b> A child is born and you may be fated only the joy of creating, not the joy of living with the child. A man builds a house and says: "I got the joy of building, living in it may or may not be written." Accept and let go. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=850s">00:14:10</a></li>
+</ul>
+<p class="op">Opinion and claim: the speaker states that fate is fixed in advance for events like marriage and a house. This is his view of prarabdha, not an established fact.</p>
+</section>
+
+<section id="forgive">
+<h2>5. Forgiveness: forgive yourself first <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=882s">00:14:42</a></h2>
+<div class="three">
+<div class="card prob"><h4>Problem</h4><p>Knots inside us: hate for a mother-in-law, daughter-in-law, brother, or one's own child. They do not leave. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=914s">00:15:14</a></p></div>
+<div class="card why"><h4>Cause</h4><p>We cannot forgive ourselves, so we cannot forgive them. The mind keeps all of it as grudges. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=914s">00:15:14</a></p></div>
+<div class="card fix"><h4>Solution</h4><p>Forgiveness means "leave it". First forgive yourself. Then say "he is like that", and he starts changing. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=914s">00:15:14</a></p></div>
+</div>
+<ul>
+<li>Question from the audience: Krishna also forgave Duryodhana? The speaker answers that for people like Duryodhana, "his punishment is his forgiveness": he burned in his own fire. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=946s">00:15:46</a></li>
+<li>On Karna: the speaker says Krishna's advice to him was just that he was reaping his deeds, and he sank in ego. In his reading Karna, who gave away his armor and earrings and his field of authority, was a fool of fame. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=976s">00:16:16</a></li>
+<li><b>Grace (kripa).</b> Consciousness, God or Krishna, whatever word you use, is like a GPS that makes its own road, "digs a path through mountains". People who change the world are accompanied by an extra spirit body. Earn grace, not money, and money comes to your feet. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1009s">00:16:49</a></li>
+<li>Lakshmi sits at Vishnu's feet; gods did not earn. Stop begging and wasting energy ("4 percent" in the caption) on "when will it happen?". He asks the audience not to speak ill of anyone, least of themselves: "I made a mistake, but I am not bad". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1039s">00:17:19</a></li>
+</ul>
+<p class="op">Opinion: his readings of Karna, Duryodhana and "earn grace, not money" are the speaker's interpretation, not scripture text.</p>
+</section>
+
+<section id="barbarik">
+<h2>6. Story: Barbarik, and the mind that never lets go <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1102s">00:18:22</a></h2>
+<div class="story">
+<p>Barbarik (worshipped as Khatu Shyam) is a warrior of the Mahabharata era whom Krishna meets in a forest on his way to find fighters. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1102s">00:18:22</a></p>
+<ul>
+<li>Barbarik says one arrow is enough to end everyone. Krishna sets a test: hit every leaf of a peepal tree. Krishna hides one leaf under his foot. The arrow still homes in; Barbarik warns Krishna to lift his foot. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1133s">00:18:53</a></li>
+<li>Krishna beheads him with the Sudarshan chakra. Reason as told: Barbarik has a boon to join whichever side is weaker, so he would swing sides and wipe out both. He has power but no knowledge. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1165s">00:19:25</a></li>
+<li>Barbarik asks to see the war; his head is placed to watch it. That head is worshipped at Khatu Shyam. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1226s">00:20:26</a></li>
+</ul>
+</div>
+<p><b>The speaker's use of it:</b> "Munna is Barbarik". The mind trips you, then cares for you, then breaks you again. It makes you fall in love, then blame; gives a car, then an accident; offers a lollipop, then a slap. It never lets you be fully sad or fully happy. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1258s">00:20:58</a></p>
+<ul>
+<li><b>Everything is Munna.</b> The same mind is all-powerful: if a person learns to "set" with it, it can make them live like a king. The whole game is the setting. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1320s">00:22:00</a></li>
+<li><b>It acts only when you let go.</b> How to let go? Like Arjuna, who after hundreds of thoughts handed everything to Krishna ("I am yours, Madhav") and won the war. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1351s">00:22:31</a></li>
+<li><b>Everything leaves anyway.</b> The womb lets the child go, seasons change, time leaves dates behind, the body leaves the soul. "It is an eternal truth, so leave it." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1382s">00:23:02</a></li>
+<li><b>The mind's seven powers:</b> lust, anger, greed, attachment, ego, jealousy (the six vikaras) plus fear as the seventh. They cannot be dropped by willpower, which is why "control the mind" fails. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1414s">00:23:34</a></li>
+</ul>
+</section>
+
+<section id="setting">
+<h2>7. "Setting" with the mind: leave what, so the mind lets go <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1478s">00:24:38</a></h2>
+<figure class="dg"><svg viewBox="0 0 420 294" role="img" aria-label="Diagram: 12 percent fixed destiny and 88 percent open to choice"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" class="ahp"/></marker></defs><rect x="60" y="8" width="300" height="40" rx="10" class="n"/><text x="210.0" y="33.0" text-anchor="middle"><tspan x="210.0" dy="0">A thought arrives, uninvited</tspan></text><line x1="210" y1="48" x2="210" y2="66" class="ln" marker-end="url(#ah)"/><rect x="10" y="66" width="190" height="70" rx="10" class="r"/><text x="105.0" y="89.0" text-anchor="middle"><tspan x="105.0" dy="0">About 12 percent</tspan><tspan x="105.0" dy="17">Fixed: events and thoughts</tspan><tspan x="105.0" dy="17">that must come (prarabdha)</tspan></text><rect x="220" y="66" width="190" height="70" rx="10" class="g"/><text x="315.0" y="89.0" text-anchor="middle"><tspan x="315.0" dy="0">About 88 percent</tspan><tspan x="315.0" dy="17">Open: depends on which</tspan><tspan x="315.0" dy="17">thought you feel</tspan></text><line x1="105" y1="136" x2="105" y2="158" class="ln" marker-end="url(#ah)"/><line x1="315" y1="136" x2="315" y2="158" class="ln" marker-end="url(#ah)"/><rect x="10" y="158" width="190" height="52" rx="10" class="r"/><text x="105.0" y="180.5" text-anchor="middle"><tspan x="105.0" dy="0">You cannot cancel it</tspan><tspan x="105.0" dy="17">Accept it</tspan></text><rect x="220" y="158" width="190" height="52" rx="10" class="g"/><text x="315.0" y="180.5" text-anchor="middle"><tspan x="315.0" dy="0">Free will = choice</tspan><tspan x="315.0" dy="17">of thought to give a seat</tspan></text><line x1="315" y1="210" x2="315" y2="232" class="ln" marker-end="url(#ah)"/><rect x="220" y="232" width="190" height="52" rx="10" class="b"/><text x="315.0" y="254.5" text-anchor="middle"><tspan x="315.0" dy="0">Big thought, felt:</tspan><tspan x="315.0" dy="17">a big result can follow</tspan></text></svg><figcaption>The speaker&#x27;s 12 / 88 model. The numbers are his own framework, not a textbook figure.</figcaption></figure><ul>
+<li><b>The finger image.</b> Telling someone "drop your finger" cannot work, it is part of him. The mind can only be settled from inside. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1478s">00:24:38</a></li>
+<li><b>Horse to water.</b> You can drag the horse to the water, but it drinks by itself. Anger, lust and greed do not obey control. What you learn is: what to leave so that the mind itself leaves. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1509s">00:25:09</a></li>
+<li>Give the mind a thought in the form of a picture. Everything on earth in "thing" form is made by the mind, a machine that turns thought into thing. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1541s">00:25:41</a></li>
+<li><b>12 percent fixed, the rest yours.</b> If a house is due in your fate, the house will come. But its size depends on your thought. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1572s">00:26:12</a></li>
+</ul>
+<div class="box">
+<h4>The house and the villa example <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1602s">00:26:42</a></h4>
+<ul>
+<li>Two men have a house due. One thinks "one bedroom, 15 lakh". His mind reads that and builds one bedroom. A second thinks "a villa". His house time comes and he gets the villa, even in another country. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1633s">00:27:13</a></li>
+<li>The mind is "innocent": it just kills the weaker and builds the stronger picture. Tell it your bigger picture. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1664s">00:27:44</a></li>
+<li>If friends laugh "you have 15 lakh and talk of a building", say "you are not in my system". The one who believes the friends shrinks back to a bedroom. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1727s">00:28:47</a></li>
+<li>Inside you the mind fights the mind: second thoughts "this is beyond you". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1727s">00:28:47</a></li>
+</ul>
+</div>
+<p>He points to Arjuna: he had to let go of fear of killing family, teachers and elders, and the 700 verses of drama. Krishna's order: think big, "no if, no but", and leave it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1757s">00:29:17</a></p>
+</section>
+<section id="guru">
+<h2>8. Arjuna and Krishna: who makes the believer? <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1820s">00:30:20</a></h2>
+<ul>
+<li><b>Audience question:</b> does belief depend on the one who makes you believe or the one who believes? The speaker says the credit is Krishna's: he <b>recognised</b> Arjuna. A guru knows which disciple can take it, and spends effort only on that one. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1820s">00:30:20</a></li>
+<li>Take it as great grace if a guru picks you. Our habit is to put "if and but" even on the guru. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1852s">00:30:52</a></li>
+<li><b>Claim:</b> if you have the Arjuna quality you can turn someone into a Krishna. A corrupt guru, if you follow him with eyes closed in truthfulness, will drop his corrupt part and walk the true path with you. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1884s">00:31:24</a></li>
+</ul>
+<p class="op">Opinion: that a disciple's sincerity can reform a corrupt teacher is the speaker's claim, with no example given beyond the idea.</p>
+</section>
+
+<section id="sajjan">
+<h2>9. Good person, bad person, saint: his ranking <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1917s">00:31:57</a></h2>
+<p class="sub2">All of this section is the speaker's opinion and a deliberately provocative one. "Sajjan" is a gentle, conventionally good person. "Durjan" is the one he calls bad, a risk-taker. "Sant" is the freed one. He warns the language is rough.</p>
+<figure class="dg"><svg viewBox="0 0 420 140" role="img" aria-label="Three types: good, bad, saint"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" class="ahp"/></marker></defs><rect x="5" y="10" width="130" height="96" rx="10" class="n"/><text x="70.0" y="37.5" text-anchor="middle"><tspan x="70.0" dy="0">Sajjan</tspan><tspan x="70.0" dy="17">&quot;good person&quot;</tspan><tspan x="70.0" dy="17">holds back, fears</tspan><tspan x="70.0" dy="17">loss, enjoys little</tspan></text><rect x="145" y="10" width="130" height="96" rx="10" class="r"/><text x="210.0" y="37.5" text-anchor="middle"><tspan x="210.0" dy="0">Durjan</tspan><tspan x="210.0" dy="17">&quot;bad person&quot;</tspan><tspan x="210.0" dy="17">takes risks, breaks</tspan><tspan x="210.0" dy="17">limits, has nerve</tspan></text><rect x="285" y="10" width="130" height="96" rx="10" class="g"/><text x="350.0" y="37.5" text-anchor="middle"><tspan x="350.0" dy="0">Sant</tspan><tspan x="350.0" dy="17">&quot;saint&quot;</tspan><tspan x="350.0" dy="17">seats nothing, keeps</tspan><tspan x="350.0" dy="17">thoughts in the pocket</tspan></text><line x1="135" y1="58" x2="145" y2="58" class="ln" marker-end="url(#ah)"/><line x1="275" y1="58" x2="285" y2="58" class="ln" marker-end="url(#ah)"/><text x="210" y="128" text-anchor="middle" class="lb">The speaker&#x27;s own ranking; his opinion, not doctrine</text></svg><figcaption>Three types in the speaker&#x27;s talk, from least to most free.</figcaption></figure><div class="tablewrap"><table>
+<tr><th>Type</th><th>How the speaker describes them</th></tr>
+<tr><td>Sajjan (good person)</td><td>Plain and ordinary. He says good people cannot pass interviews, build businesses or get home peace, they just "get by". Fears losing what he has: will not take the plastic off the car seat, will not turn on the AC. Cannot enjoy. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1917s">00:31:57</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2572s">00:42:52</a></td></tr>
+<tr><td>Durjan (bad person)</td><td>Experiments, takes risks, breaks limits, dreams what the world calls mad. He says that takes nerve. A durjan who becomes a saint has more power than a good person. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1979s">00:32:59</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2009s">00:33:29</a></td></tr>
+<tr><td>Sant (saint)</td><td>Does not need anything. Wealth, beauty or power put in front is "let it lie". He calls this the hardest nerve of all. Takes thoughts as they come and go, "keeps them in the pocket". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2039s">00:33:59</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2602s">00:43:22</a></td></tr>
+</table></div>
+<ul>
+<li>He says a good person "cannot teach letting go", a saint can, because the saint has lived it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2071s">00:34:31</a></li>
+<li>His advice: first drop being "good". "Have fun first", break the old pattern, wander and spoil. The social conditioning of good and bad binds us. A saint says nothing is good or bad. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2103s">00:35:03</a></li>
+<li>He gives Bhishma as an example of a "too good" man whose acts did harm (the Amba story). <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1917s">00:31:57</a></li>
+<li><b>Duryodhana claim.</b> The speaker says Duryodhana knew everything, had the same guru as the Pandavas, but liked wrong. He says the father told him "go enjoy", so Duryodhana got heaven, and puts it down to one-pointed focus. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2133s">00:35:33</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2163s">00:36:03</a></li>
+</ul>
+<p class="op">Opinion, not advice. This is the speaker's own provocative view. Do not read it as encouragement to harm anyone or to act recklessly, and nothing here is a statement of religious doctrine. Check any scriptural claim yourself.</p>
+</section>
+
+<section id="sant">
+<h2>10. What a saint asks for, and why a saint does not need to ask <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2196s">00:36:36</a></h2>
+<ul>
+<li>A saint's blessing makes many rich, but the saint himself does not become rich. He knows "it is a children's game". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2196s">00:36:36</a></li>
+<li>If everyone in the room asks God: a job, a child's marriage, a building, 100 crore to clear a debt, these are all asked from the 12 percent. A saint would ask for the power to turn matter into energy and energy into matter, "imagine it and make it". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2226s">00:37:06</a></li>
+<li>He says this class is about that: what to imagine, how, and what to leave so that the thing is made. He calls it <b>manifestation</b>. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2259s">00:37:39</a></li>
+<li><b>A saint is left with only the 12 percent.</b> One comes with a car, the saint says "put it down". One comes with a dagger and cancer, "put that down too". If it were absent there would be no sorrow, but then no joy either. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2259s">00:37:39</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2289s">00:38:09</a></li>
+<li>Accept the mind's doings and the mind calms immediately. Do not try to control it. Mangeram succeeded the day he stopped fighting himself. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2289s">00:38:09</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2320s">00:38:40</a></li>
+<li><b>Sudden thoughts come true.</b> A listener says some thoughts come without believing and happen. Speaker: that is the 12 percent. The mind also gives good things first and then the bad: a big car, then an accident; a lovely husband, then trouble. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2354s">00:39:14</a></li>
+</ul>
+</section>
+
+<section id="shared">
+<h2>11. Shared consciousness: pets, plants, loved ones <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2385s">00:39:45</a></h2>
+<p class="op">Claims, not facts. These are the speaker's statements about energy and illness. None of them is medical advice and they have not been checked here.</p>
+<ul>
+<li>A listener asks about thoughts that come true for loved ones. He answers that we also give power to near and dear ones, even a dog. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2385s">00:39:45</a></li>
+<li>If a household pet is ill, find who is most attached to it, the pet takes that person's illness. A girl who loves her dog does not fall ill, the dog does. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2417s">00:40:17</a></li>
+<li><b>Tulsi plant.</b> A grandmother's tulsi stays fine until she falls ill, then it withers and she recovers. After she dies tulsi does not survive in that house. He says this is joined consciousness, "we borrow power". The saint gives it to others: "take it, child". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2447s">00:40:47</a></li>
+<li>On a woman planting tulsi during her periods: the speaker says the plant wilts, then recovers. He explains that in those days the woman is very weak because the Moon works on the cycle and the egg. He mentions an older rule that she should not cook those days, and that today many say it is not impure but she is weak herself. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2480s">00:41:20</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2510s">00:41:50</a></li>
+</ul>
+</section>
+
+<section id="sofa">
+<h2>12. Thought, emotion, feeling: the sofa image <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2510s">00:41:50</a></h2>
+<div class="lead"><p>The key picture of the talk: every thought is a guest. The one you <b>give a seat on your sofa</b> becomes an emotion and then a feeling, and the body and life then build it. The mind keeps sending guests whether you like it or not.</p></div>
+<figure class="dg"><svg viewBox="0 0 420 234" role="img" aria-label="Flow from thought to emotion to feeling to result, with an observe branch"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" class="ahp"/></marker></defs><rect x="110" y="8" width="200" height="40" rx="10" class="n"/><text x="210.0" y="33.0" text-anchor="middle"><tspan x="210.0" dy="0">Thought (mind sends it)</tspan></text><line x1="210" y1="48" x2="210" y2="66" class="ln" marker-end="url(#ah)"/><rect x="110" y="66" width="200" height="40" rx="10" class="b"/><text x="210.0" y="91.0" text-anchor="middle"><tspan x="210.0" dy="0">You give it a seat (the sofa)</tspan></text><line x1="210" y1="106" x2="210" y2="124" class="ln" marker-end="url(#ah)"/><rect x="110" y="124" width="200" height="40" rx="10" class="b"/><text x="210.0" y="149.0" text-anchor="middle"><tspan x="210.0" dy="0">Emotion, then feeling</tspan></text><line x1="210" y1="164" x2="210" y2="182" class="ln" marker-end="url(#ah)"/><rect x="110" y="182" width="200" height="40" rx="10" class="r"/><text x="210.0" y="207.0" text-anchor="middle"><tspan x="210.0" dy="0">Body and life act it out</tspan></text><line x1="110" y1="86" x2="50" y2="110" class="ln" marker-end="url(#ah)"/><rect x="5" y="110" width="100" height="52" rx="10" class="g"/><text x="55.0" y="132.5" text-anchor="middle"><tspan x="55.0" dy="0">Observe it,</tspan><tspan x="55.0" dy="17">do not seat it</tspan></text><line x1="55" y1="162" x2="55" y2="184" class="ln" marker-end="url(#ah)"/><rect x="5" y="184" width="100" height="40" rx="10" class="g"/><text x="55.0" y="209.0" text-anchor="middle"><tspan x="55.0" dy="0">It passes</tspan></text></svg><figcaption>The speaker&#x27;s chain: what is felt gets built. The control point is the first step.</figcaption></figure><div class="tablewrap"><table>
+<tr><th>Step</th><th>As the speaker puts it</th></tr>
+<tr><td>Thought</td><td>Fixed by the mind (the 12 percent): comes uninvited, day or night, "like a gun firing". Not in your control. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2541s">00:42:21</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2633s">00:43:53</a></td></tr>
+<tr><td>Emotion</td><td>The thought you invite in: "come in, please sit". You get involved, and now you feel the abuse or the praise. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2665s">00:44:25</a></td></tr>
+<tr><td>Feeling</td><td>What you actually feel in the body. Feelings decide whether you manifest, and add to the 12 percent to bring the other 88. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2728s">00:45:28</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2789s">00:46:29</a></td></tr>
+</table></div>
+<ul>
+<li><b>Three attitudes.</b> The saint watches thoughts come and go ("you too came? go"). The durjan says "come, bad one, pull up a chair". The sajjan lets even the good ones frighten him: the new car, will it be stolen, do not turn on the AC. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2541s">00:42:21</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2572s">00:42:52</a></li>
+<li><b>The abuse that will not leave.</b> A dear friend insults you, you gave it a sofa and hugged it, now it does not leave. Equally, a blessing you seat will thrill you. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2696s">00:44:56</a></li>
+<li><b>Do not say "no, not you".</b> Telling a thought not to sit gives it attention, like warning a girl "do not throw balloons" on Holi: it will come with its own chair. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2728s">00:45:28</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2758s">00:45:58</a></li>
+<li>The guru's role: help you choose which thought to seat. Meanwhile the mind keeps bombarding with lust, anger, greed, attachment, ego, jealousy and fear, e.g. a sudden fear of a lizard or a snake in the toilet, or a child told "do not put your foot down, a hand will pull you". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2789s">00:46:29</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2819s">00:46:59</a></li>
+<li>Until you learn to observe, these thoughts sit down and your life copies them. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2850s">00:47:30</a></li>
+</ul>
+</section>
+<section id="preliving">
+<h2>13. Pre-living and the "unwanted wants" <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2850s">00:47:30</a></h2>
+<ul>
+<li>He asks how you feel when you have something, when you want it, when you do not want it, and when you already enjoy it in advance. Enjoying it in advance he calls <b>pre-living</b>. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2881s">00:48:01</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2911s">00:48:31</a></li>
+<li><b>Unwanted wants.</b> We chant the thing we do NOT want ("let her not be his, let her not be his") hundreds of times, like a bhajan. We want that badly, so the call reaches fast. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2911s">00:48:31</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2942s">00:49:02</a></li>
+<li>Pushing after a thing ("pichhe padna") is the wrong way. And when you already have something, you feel nothing, you do not feel your healthy breath. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2972s">00:49:32</a></li>
+<li><b>The art.</b> Decide which thought sits on the sofa and it manifests: car, house, job. We learn it but do not practise, and the mind does not allow practice. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3003s">00:50:03</a></li>
+<li><b>Even if not in the 12 percent.</b> Question: if it is not written, does it still happen? The speaker says it will, but you may not be able to enjoy it. People build houses and buildings their whole life and their grandchildren or the government enjoy them. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3034s">00:50:34</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3065s">00:51:05</a></li>
+<li>Once you learn the art, he says you could heal, make illness vanish; a doctor whose operations work has already "pre-lived" the success. A doctor who thinks "I will earn marks from this operation" can lose the patient. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3065s">00:51:05</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3098s">00:51:38</a></li>
+</ul>
+<p class="op">Claim: the speaker links surgical success and failure to the doctor's inner state. This is not a medical statement and he gives no evidence.</p>
+</section>
+
+<section id="body">
+<h2>14. Body, mind and self: who runs what <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3222s">00:53:42</a></h2>
+<figure class="dg"><svg viewBox="0 0 420 232" role="img" aria-label="Stack: body 72 percent, mind 12 percent, self 6 percent"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" class="ahp"/></marker></defs><rect x="40" y="8" width="340" height="56" rx="10" class="b"/><text x="210.0" y="32.5" text-anchor="middle"><tspan x="210.0" dy="0">Body: about 72 percent</tspan><tspan x="210.0" dy="17">Innocent, runs by itself, obeys what is felt</tspan></text><rect x="40" y="76" width="340" height="56" rx="10" class="r"/><text x="210.0" y="100.5" text-anchor="middle"><tspan x="210.0" dy="0">Mind (&quot;Munna&quot;): about 12 percent</tspan><tspan x="210.0" dy="17">Greedy, fearful, restless; sends the thoughts</tspan></text><rect x="40" y="144" width="340" height="56" rx="10" class="g"/><text x="210.0" y="168.5" text-anchor="middle"><tspan x="210.0" dy="0">Self (Swayam): about 6 percent</tspan><tspan x="210.0" dy="17">Calm witness; breath, sleep, digestion run here</tspan></text><text x="210" y="222" text-anchor="middle" class="lb">Percentages are the speaker&#x27;s own and the captions are noisy.</text></svg><figcaption>Three parts of a person as the speaker describes them.</figcaption></figure><ul>
+<li><b>Prarabdha cases.</b> Doctors cannot find the disease in a person; someone with all the learning fails every exam; a wise man whose own child does not listen; a doctor who cannot cure his own illness. He says this is prarabdha. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3222s">00:53:42</a></li>
+<li><b>The body is innocent.</b> It says "I want to eat, I want to digest", it does not care what. Body about 72 percent in his count. Stay in the self and things come. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3253s">00:54:13</a></li>
+<li><b>Aura and chakras (audience question).</b> If the chakras are awake the aura is strong. If the lower two are blocked the aura shrinks inwards and wastes itself. When it rises it grows like a tree with fruit, flower and shade. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3315s">00:55:15</a></li>
+<li>A saint sees the tree inside a seed. The aura is the subtle body. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3345s">00:55:45</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3375s">00:56:15</a></li>
+<li><b>Self (Swayam) versus mind.</b> The self, about 6 percent, is the calm witness. The mind is about 12 percent. But the self is so stable that if its watch is placed on the mind, "even the mind folds its hands". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3375s">00:56:15</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3406s">00:56:46</a></li>
+<li>Everything in the body that runs "by itself" is the self: sleep, waking, breath, digestion, growth. The mind says "I want the strength of that innocent body". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3406s">00:56:46</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3437s">00:57:17</a></li>
+<li><b>Food opinion.</b> He says whether you eat vegetarian or not, drink or not, the body processes it, and that liver and kidney trouble depend on whether attention leaves the self. When attention leaves the self, breath, sleep and digestion go wrong. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3467s">00:57:47</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3498s">00:58:18</a></li>
+</ul>
+<p class="op">Health claim, not advice. He says alcohol and meat have no link to disease here. Do not follow this as a medical statement. A doctor, not the video, answers diet and liver questions.</p>
+<p class="sub2">Mind 12 percent, body 72 percent and self 6 percent are the speaker's own figures. The captions around them are noisy.</p>
+</section>
+
+<section id="stages">
+<h2>15. Life stages: grow, maintain, let go <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3528s">00:58:48</a></h2>
+<figure class="dg"><svg viewBox="0 0 420 178" role="img" aria-label="Three life stages: grow, maintain and share, let go"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" class="ahp"/></marker></defs><rect x="5" y="20" width="130" height="70" rx="10" class="n"/><text x="70.0" y="43.0" text-anchor="middle"><tspan x="70.0" dy="0">Grow</tspan><tspan x="70.0" dy="17">learn, build, climb</tspan><tspan x="70.0" dy="17">(student years)</tspan></text><rect x="145" y="20" width="130" height="70" rx="10" class="b"/><text x="210.0" y="43.0" text-anchor="middle"><tspan x="210.0" dy="0">Maintain, then share</tspan><tspan x="210.0" dy="17">household life</tspan><tspan x="210.0" dy="17">begin to give</tspan></text><rect x="285" y="20" width="130" height="70" rx="10" class="g"/><text x="350.0" y="43.0" text-anchor="middle"><tspan x="350.0" dy="0">Let go</tspan><tspan x="350.0" dy="17">after about 40-50</tspan><tspan x="350.0" dy="17">(retreat stage)</tspan></text><line x1="135" y1="55" x2="145" y2="55" class="ln" marker-end="url(#ah)"/><line x1="275" y1="55" x2="285" y2="55" class="ln" marker-end="url(#ah)"/><rect x="30" y="112" width="360" height="56" rx="10" class="r"/><text x="210.0" y="136.5" text-anchor="middle"><tspan x="210.0" dy="0">If you keep grabbing past the stage,</tspan><tspan x="210.0" dy="17">the body and family make you cry</tspan></text></svg><figcaption>Life stages as the speaker uses them: ashram stages tell you when to start giving up.</figcaption></figure><ul>
+<li>Seeing the tree in the seed he calls intuition. We grow at 15, 20, 25, 30, then we maintain and stop growing. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3528s">00:58:48</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3559s">00:59:19</a></li>
+<li>The ashram stages exist for this: brahmacharya to rise, grihastha to share, vanaprastha to begin letting go. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3559s">00:59:19</a></li>
+<li>We do not let go: the child is grown up and we still cry for him. The body says it is not growing now (grey hair, brittle teeth, low vitamin D) but we refuse to let go. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3591s">00:59:51</a></li>
+<li>Someone who did not begin letting go according to age will keep crying. Those who learnt it party, work two hours, and "money prints like a rocket". If learnt early, he says you could become a tech billionaire. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3623s">01:00:23</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3653s">01:00:53</a></li>
+<li>The mind says "I want, I want" in between, and the 25-year ambition brings money until maintenance age, then illness instead. So read it and let go. Forgive a "child" of 30 or 40 who cannot let go: "you let go, he will not". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3715s">01:01:55</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3746s">01:02:26</a></li>
+<li><b>Mind versus self at 40.</b> The mind (Barbarik) first makes you jump, then beats you: "do not laugh so much, you will cry". More lust, anger, greed, attachment, ego and fear means more beating, and then the mind turns you into a gentle person. Some stay crying all their life; others go durjan to sajjan to sant. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3778s">01:02:58</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3810s">01:03:30</a></li>
+</ul>
+</section>
+
+<section id="feellaw">
+<h2>16. The central rule: what you feel gets built <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3872s">01:04:32</a></h2>
+<div class="lead"><p>The speaker calls this the biggest formula of the class: <b>whatever you feel, will happen</b>. Whoever you sit on the sofa and have tea with, "copies" will be made of them.</p></div>
+<div class="three">
+<div class="card prob"><h4>Problem</h4><p>You keep a few people seated on the sofa: hate for A, jealousy of B, anger at C, fear of D. They stay there for years, so your life keeps delivering them. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4587s">01:16:27</a></p></div>
+<div class="card why"><h4>Cause</h4><p>Body and cosmos are "innocent": they do whatever is felt, good or bad, with no judgement. A child wets himself in fear; the body just acts. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3902s">01:05:02</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3932s">01:05:32</a></p></div>
+<div class="card fix"><h4>Solution</h4><p>Watch thoughts as they come. A thought you notice but do not feel dies. Give the sofa only to thoughts you want built. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4087s">01:08:07</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4119s">01:08:39</a></p></div>
+</div>
+<ul>
+<li>People repeat "I will get cancer", and cancer comes. He says cancer, fear and neighbour trouble come for the one who thinks and feels them; it is not the substance but the energy. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4025s">01:07:05</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4055s">01:07:35</a></li>
+<li><b>Want a car, not knowing how.</b> A child asks his father "I want a car", the father says "I can only afford a motorbike", yet years later buys it. Poor children settle abroad. "They wanted it, and let it go." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3994s">01:06:34</a></li>
+<li>Do not fight the mind by saying "control anger": that makes anger bigger. Control the <b>thought</b>. The rest is a chain reaction. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4087s">01:08:07</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4119s">01:08:39</a></li>
+<li>Keep the good thought on the sofa: house, property, love. The mind may ask for a little room for tension and fights; say "I have seen you" and let it pass. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4150s">01:09:10</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4181s">01:09:41</a></li>
+<li><b>Do not divert a bad thought; talk to it.</b> Like a dog barking, if you run it bites. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4181s">01:09:41</a></li>
+</ul>
+<p class="op">Opinion and claim: that feeling alone causes illness, accidents and neighbour trouble is the speaker's. It is not a medical or scientific statement, and nobody should skip treatment because of it.</p>
+</section>
+<section id="freewill">
+<h2>17. Free will and observation: the one control you have <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4212s">01:10:12</a></h2>
+<ul>
+<li>A thought you control does not become a feeling. But feelings arrive on their own because we are "programmed": someone barks and we bark, someone warns and we fear, we jump to the future. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4212s">01:10:12</a></li>
+<li><b>Free will</b> means one power only: you choose which thought sits and which one leaves. "That is the whole key. The rest is a chain reaction." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4244s">01:10:44</a></li>
+<li>Envy, anger, doubt, fear are all the mind's work. If you keep feeling "it will happen again", it will. Body and God are innocent: they do what you felt. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4275s">01:11:15</a></li>
+<li><b>Observation has to run ahead.</b> Anger is natural, but if you know "anger is coming", you cannot do it. Normally we find out after, and regret. A small child only knows after the act. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4305s">01:11:45</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4336s">01:12:16</a></li>
+<li>Example he gives: a wife asks "promise you will not get angry", and that promise switches on observation, so the husband cannot get angry. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4336s">01:12:16</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4368s">01:12:48</a></li>
+<li><b>The loop.</b> Feeling, then body behaves the same, forms a pattern; the pattern keeps your life the same. You repeat the same complaint every 15 days and every sixth month. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4400s">01:13:20</a></li>
+<li>The one who "puts you in the middle" and makes you feel differently is the guru, because he teaches manifestation. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4432s">01:13:52</a></li>
+<li>Audience: so everything is Munna? Speaker: yes, it is a command already made; it cannot be cancelled. It is complicated until it turns easy, like a child learning a bicycle. "Neither easy nor hard, neither good nor bad: practice." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4463s">01:14:23</a></li>
+</ul>
+<div class="story">
+<p><b>The child and the five hundred rupees.</b> A baby who took money from his father's purse and knows his father knows, goes silent, "I am being observed, I will stay quiet". He learns silence. The speaker's point: that same observation, turned inward, is how you settle the mind. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4493s">01:14:53</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4524s">01:15:24</a></p>
+</div>
+</section>
+
+<section id="minds">
+<h2>18. Conscious and subconscious: 10 and 90 <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4524s">01:15:24</a></h2>
+<ul>
+<li>The conscious (awake) mind does about 10 paise worth of work, the subconscious about 90 paise. At night the 10 sleeps and both work together. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4524s">01:15:24</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4555s">01:15:55</a></li>
+<li>The subconscious is very innocent: tell it "jump" and it jumps, which he says is how suicides happen. You can only choose what to give it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4555s">01:15:55</a></li>
+<li><b>Four people on the sofa.</b> If you keep four people seated, A you hate, B you envy, C you anger at, D you fear, then below the navel the mind will give you stomach trouble while the medical reports come back clean. Send them home, put love there, and the stomach is fine. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4587s">01:16:27</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4618s">01:16:58</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4648s">01:17:28</a></li>
+</ul>
+<div class="three">
+<div class="card prob"><h4>Problem</h4><p>Body trouble that shows nothing in reports; stomach upset on the day you meet an uncle. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4648s">01:17:28</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5581s">01:33:01</a></p></div>
+<div class="card why"><h4>Cause (speaker's view)</h4><p>Hate, anger, fear and greed held on the sofa. The body learns the pattern and fires it every time that person appears. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5611s">01:33:31</a></p></div>
+<div class="card fix"><h4>Solution</h4><p>Release them, one by one; forgive; let the self run it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4679s">01:17:59</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6136s">01:42:16</a></p></div>
+</div>
+<p class="op">The stomach and report claim is the speaker's, with no study cited. It is not a reason to ignore a real symptom.</p>
+</section>
+
+<section id="sadhu">
+<h2>19. Story: the sadhu, the lassi and the buffalo <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4709s">01:18:29</a></h2>
+<div class="story">
+<ul>
+<li>A sadhu walks happily, chewing paan and carrying a lassi cup he got free. A young couple behind him mock him: scruffy, fool, "an animal, no sense". He hears it and says only "it is the giver's wish". He does not seat anyone on his sofa. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4742s">01:19:02</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4772s">01:19:32</a></li>
+<li>The young man kicks a pebble that hits his back, lassi spills on his kurta. The sadhu says "all right, Lord, as you will". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4772s">01:19:32</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4804s">01:20:04</a></li>
+<li>They slap his head, the girl spits on him. He wipes it and says "what else do you want to give today?". Still no one on the sofa. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4834s">01:20:34</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4865s">01:21:05</a></li>
+<li>A little way on, a buffalo charges. In trying to save the girl the young man staggers, she falls and her head splits, he fights the buffalo and breaks his leg. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4865s">01:21:05</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4898s">01:21:38</a></li>
+<li>Passersby tell the sadhu "the saint's mockery hit them". The sadhu says "I did nothing. I kept telling him to let it go, he would not. The account of deeds is settled by someone else". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4898s">01:21:38</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4929s">01:22:09</a></li>
+</ul>
+</div>
+<ul>
+<li><b>His reading.</b> By not seating anyone, the energy they threw at him did not go into his body. The cosmos closes that account for you, "because that energy does not go empty". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4961s">01:22:41</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4991s">01:23:11</a></li>
+<li>Who is on your sofa? One person, one cousin, one neighbour. They affect your body and your life. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4991s">01:23:11</a></li>
+<li>Whoever keeps feeling "no money, no money" never has enough. Whoever says "what shortage of notes?" does not lack. The same goes for "my daughter-in-law does not listen". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5022s">01:23:42</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5053s">01:24:13</a></li>
+</ul>
+<p class="op">Speaker's comment on the story: it is told many ways and is a teaching tale. Read it as a story, not a promise that nobody gets hurt when they let go.</p>
+</section>
+
+<section id="rice">
+<h2>20. The rice-cooking picture <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5146s">01:25:46</a></h2>
+<figure class="dg"><svg viewBox="0 0 420 232" role="img" aria-label="Diagram: wish as rice, cosmos as fire, observation as sieve"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" class="ahp"/></marker></defs><rect x="10" y="8" width="190" height="52" rx="10" class="n"/><text x="105.0" y="30.5" text-anchor="middle"><tspan x="105.0" dy="0">The wish</tspan><tspan x="105.0" dy="17">(the rice)</tspan></text><rect x="220" y="8" width="190" height="52" rx="10" class="n"/><text x="315.0" y="30.5" text-anchor="middle"><tspan x="315.0" dy="0">The cosmos</tspan><tspan x="315.0" dy="17">(the fire)</tspan></text><line x1="105" y1="60" x2="105" y2="90" class="ln" marker-end="url(#ah)"/><line x1="315" y1="60" x2="315" y2="90" class="ln" marker-end="url(#ah)"/><rect x="10" y="90" width="190" height="60" rx="10" class="g"/><text x="105.0" y="108.0" text-anchor="middle"><tspan x="105.0" dy="0">Your job: sieve out</tspan><tspan x="105.0" dy="17">the pebbles (observe</tspan><tspan x="105.0" dy="17">every thought)</tspan></text><rect x="220" y="90" width="190" height="60" rx="10" class="r"/><text x="315.0" y="108.0" text-anchor="middle"><tspan x="315.0" dy="0">Fire cooks whatever</tspan><tspan x="315.0" dy="17">you put in, good</tspan><tspan x="315.0" dy="17">or bad</tspan></text><line x1="105" y1="150" x2="105" y2="178" class="ln" marker-end="url(#ah)"/><rect x="10" y="178" width="400" height="44" rx="10" class="b"/><text x="210.0" y="205.0" text-anchor="middle"><tspan x="210.0" dy="0">Watch the pot: unwatched rice burns, so keep observing</tspan></text></svg><figcaption>The rice-cooking picture for manifestation, as the speaker gives it.</figcaption></figure><ul>
+<li>A man, a woman, the sun, the earth: the sun shines, the earth accepts. The womb has no preference whether the child will be a scientist or something else, it just makes the baby. God is the same: good or bad, it builds what you thought. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5146s">01:25:46</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5177s">01:26:17</a></li>
+<li><b>Rice on the fire.</b> The fire does not care, it cooks. Your work is to sort out the pebbles: that is free will. Watch, filter, clean, then put it on. It will cook. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5207s">01:26:47</a></li>
+<li>If you go to God as a king, he makes you a king; as a beggar, a beggar. He lives in your breath: "find yourself, find God". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5237s">01:27:17</a></li>
+<li>After this understanding, "we have nothing to do now, now we sleep". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5267s">01:27:47</a></li>
+<li>Audience: fire can also burn the rice. Speaker: that is why observation is needed, the sieve work, constant watching. Otherwise the rice burns, we cannot enjoy property, son or job. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5299s">01:28:19</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5330s">01:28:50</a></li>
+<li><b>Invoke someone you trust.</b> When you want to manifest something, call your guru or deity into your mind ("come into me, I begin to want this today, guide me, let me enjoy it"). He says all forms are one formless; those who knew themselves were worshipped. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5361s">01:29:21</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5392s">01:29:52</a></li>
+<li>"If you accept yourself as good, the world will call you good. You criticise yourself, so criticism comes." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5392s">01:29:52</a></li>
+</ul>
+</section>
+<section id="qa1">
+<h2>21. Questions: bad deaths, weight, and why he says "sleep" <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5423s">01:30:23</a></h2>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>Speaker's answer</th></tr>
+<tr><td>Did Kans, Ravana, Putana and others get their ends from their own mind, or did they manifest their own deaths?</td><td>All manifest on their own. A "bad death" is a death of the lower chakras, a good one of the upper ones. Peaceful or rotting is automatic. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5423s">01:30:23</a></td></tr>
+<tr><td>Do we manifest weight gain and loss?</td><td>Yes. A girl who sits crying "I am fat" keeps feeling heavy and the subconscious says "so be it". Accept it, let it go, practise, "talk to the mind". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5453s">01:30:53</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5484s">01:31:24</a></td></tr>
+<tr><td>How do we talk to the mind with no time or effort?</td><td>He says: do not work for manifestation, sleep. See next section. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5515s">01:31:55</a></td></tr>
+</table></div>
+<p class="op">The weight answer is a claim only, not a diet or health statement.</p>
+</section>
+
+<section id="sleeping">
+<h2>22. "Do nothing, sleep": the night practice <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5515s">01:31:55</a></h2>
+<div class="lead"><p>The speaker's idea: manifestation does not need hard effort. It uses the 8 hours of sleep, when the self is strongest. "8 hours of sleep and 16 hours of enjoyment." Do your work, but give the command at night.</p></div>
+<ul>
+<li>A rich man does not work harder than a rickshaw driver, he says: "he is commanding the cosmos while asleep". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5547s">01:32:27</a></li>
+<li>During semi-death in sleep "who is strongest? the self". The self feeds the whole body at night. The body keeps a clock: you sleep at 1 and are hungry at 6, and a new schedule takes days to take. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5581s">01:33:01</a></li>
+<li>When you get up, the mind has been waiting eight hours with its thoughts, and starts again from the page where you slept. It breaks the night with senseless dreams so that you spend the morning hunting for their meaning. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5642s">01:34:02</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5673s">01:34:33</a></li>
+</ul>
+<figure class="dg"><svg viewBox="0 0 420 290" role="img" aria-label="Flowchart of the bedtime release and wish practice"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" class="ahp"/></marker></defs><rect x="90" y="8" width="240" height="40" rx="10" class="n"/><text x="210.0" y="33.0" text-anchor="middle"><tspan x="210.0" dy="0">Lie flat, no pillow, head straight</tspan></text><line x1="210" y1="48" x2="210" y2="66" class="ln" marker-end="url(#ah)"/><rect x="90" y="66" width="240" height="40" rx="10" class="b"/><text x="210.0" y="82.5" text-anchor="middle"><tspan x="210.0" dy="0">Breath at the navel: belly rises</tspan><tspan x="210.0" dy="17">on the in-breath, falls on the out</tspan></text><line x1="210" y1="106" x2="210" y2="124" class="ln" marker-end="url(#ah)"/><rect x="90" y="124" width="240" height="40" rx="10" class="b"/><text x="210.0" y="140.5" text-anchor="middle"><tspan x="210.0" dy="0">Picture each person on your</tspan><tspan x="210.0" dy="17">&quot;sofa&quot; and free them, one by one</tspan></text><line x1="210" y1="164" x2="210" y2="182" class="ln" marker-end="url(#ah)"/><rect x="90" y="182" width="240" height="40" rx="10" class="b"/><text x="210.0" y="198.5" text-anchor="middle"><tspan x="210.0" dy="0">Hold one wish, feel it done,</tspan><tspan x="210.0" dy="17">no &quot;how&quot;</tspan></text><line x1="210" y1="222" x2="210" y2="240" class="ln" marker-end="url(#ah)"/><rect x="90" y="240" width="240" height="40" rx="10" class="g"/><text x="210.0" y="256.5" text-anchor="middle"><tspan x="210.0" dy="0">Sleep; the self carries it</tspan><tspan x="210.0" dy="17">Repeat nightly</tspan></text></svg><figcaption>The speaker&#x27;s bedtime practice, step by step.</figcaption></figure><h3>The practice, in his order <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6014s">01:40:14</a></h3>
+<ol>
+<li>Lie down straight with <b>no pillow</b> just before sleep, head aligned. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6014s">01:40:14</a></li>
+<li>Put attention on the <b>navel and the breath</b>: belly rises on the in-breath, goes in on the out-breath. He says thoughts come from above and are burned at the navel fire. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6044s">01:40:44</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6075s">01:41:15</a></li>
+<li>Do this for some nights and the navel gets slack and sleep comes, even for insomnia. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6075s">01:41:15</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6106s">01:41:46</a></li>
+<li>While half-asleep, <b>release the people on your sofa</b> one by one: the one owed money, the bill, the lad you hate, the girl who troubles you, in imagination, opening their chains. He says the next day the hate and quarrel are gone. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6106s">01:41:46</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6136s">01:42:16</a></li>
+<li>Then take one wish. Do not ask "where will the money come from?". Pay the debts in the mind, fold hands, thank, and sleep. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6167s">01:42:47</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6198s">01:43:18</a></li>
+<li>Compare: the student who sleeps worried "will I fail tomorrow" brings failure; the child who sleeps enjoying TV, "it will be fine", passes. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6198s">01:43:18</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6229s">01:43:49</a></li>
+<li>"Practice, practice. I say it again or you will say it did not work." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6167s">01:42:47</a></li>
+</ol>
+<ul>
+<li>He lists the energy channels: pingala (right, hot), ida (left, cool), sushumna (centre), and says there is a full class on them. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6229s">01:43:49</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6259s">01:44:19</a></li>
+<li>If a nagging thought returns, say "it will be seen to" (dekha jayega). If you keep fighting, "the mind wins": you begin to fight yourself. Do not argue, because the argument is its food. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6259s">01:44:19</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6291s">01:44:51</a></li>
+</ul>
+<p class="op">Remedy and claim. The pillow, navel breathing and release practice are the speaker's method. They have no outside check here. They are a relaxation exercise at most and not a way to get money, jobs or exam results; do not cut study or treatment because of them.</p>
+</section>
+
+<section id="pitar">
+<h2>23. Dreams, ancestors and prayer <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5673s">01:34:33</a></h2>
+<ul>
+<li>Dreams that make no sense are the mind's trick. When ancestors (pitar) appear in a dream and ask for food, feed dogs, crows and cows in their name. He says it is a feeling, and if you feed even a dog with real feeling, your prayer reached the ancestors. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5673s">01:34:33</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5704s">01:35:04</a></li>
+<li>He says to pray, but you must take on the character of whoever you pray to; a stone idol will not hear otherwise. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5704s">01:35:04</a></li>
+<li>Audience: do ancestors take birth again? Speaker: yes, they take new births too. He says three generations of DNA match, so praying to ancestors "enlarges three quarters of your DNA". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5735s">01:35:35</a></li>
+<li>"I have left it to you" means no more tension, no whining, no fear, no jealousy. Then three quarters of you has let go; the remaining one quarter is the waking brain, so in the day you pray (to ancestors, Hanuman, Ram, a guru) and let go there too. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5765s">01:36:05</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5797s">01:36:37</a></li>
+<li>At night the 10 percent conscious mind prepares to meet the unconscious. The 90 percent takes the files as given: "file passed, file passed". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5827s">01:37:07</a></li>
+</ul>
+<p class="op">Claim: the DNA statement is the speaker's own and is not a scientific finding. The feeding of dogs, crows and cows for ancestors is a traditional practice he describes; he gives no dosing, count or day.</p>
+</section>
+
+<section id="qa2">
+<h2>24. Questions: parents, family, and the mind's cleverness <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5858s">01:37:38</a></h2>
+<ul>
+<li><b>Mothers' worry.</b> A mother worrying "my child, my child" gets exactly that. We even harm each other. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5858s">01:37:38</a></li>
+<li><b>Whose effect wins when parents disagree?</b> The more dominating parent. The child is angry at everyone except you if you are the one who feels "he is an angry child". "The cosmos gives you what you feel." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5889s">01:38:09</a></li>
+<li><b>Bad thoughts that keep returning.</b> Say "stop" and it comes back. Do not let it sit and do not feel it. If the bad thought is strong, "pre-live it": cry fully for 15 to 20 minutes about the death or the loss, and the uncle will not die. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5920s">01:38:40</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5951s">01:39:11</a></li>
+<li><b>If a wife is always anxious about money.</b> He says the husband will never lack and will trouble her, and that rich men sometimes make a wife cry over 10 rupees. Her feeling is hers alone. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5951s">01:39:11</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5982s">01:39:42</a></li>
+<li>Individual effects are individual: four eat paneer, one gets sick. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5982s">01:39:42</a></li>
+<li>Lucid dreaming: the semi-sleep state between conscious, subconscious and unconscious, where he places the practice. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6014s">01:40:14</a></li>
+</ul>
+<p class="op">Opinion: "pre-live it and the death will not happen" is the speaker's claim and a strong one. It is not a medical or safety statement and not a replacement for care, for real people in real need.</p>
+</section>
+<section id="accept">
+<h2>25. The mind switches sides; acceptance versus self-impressed <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6291s">01:44:51</a></h2>
+<ul>
+<li><b>Pain.</b> Accepting "I have pain, fine" makes the mind (Barbarik) change side: it first cures you, then when you say "I am healthy now" it switches again and breaks the leg again. Watch that trick. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6322s">01:45:22</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6353s">01:45:53</a></li>
+<li><b>Time passes.</b> A bad period ends, and later you hardly feel the difference: 45 days in plaster, then "so what". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6322s">01:45:22</a></li>
+<li><b>Accepting yourself versus being self-impressed.</b> Accepting is about yourself. Being self-impressed is a contest with someone else. Send the other to hell, do not stay bound to them. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6385s">01:46:25</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6416s">01:46:56</a></li>
+<li><b>Side story:</b> an elder keeps telling a boy "you are a good child", and the boy turns into a good child in front of the elder, in a kind of hypnosis. The father who complains says "you explain to him, he will not listen to us". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6416s">01:46:56</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6447s">01:47:27</a></li>
+<li><b>Last thought at death.</b> Asked what to think so the next life is good: "I am satisfied with this life", then the speaker moves on to the 40-year point. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6447s">01:47:27</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6478s">01:47:58</a></li>
+</ul>
+</section>
+
+<section id="give">
+<h2>26. After 40: give, lend to God, and the necklace story <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6478s">01:47:58</a></h2>
+<ul>
+<li>After about 40 you cannot grow: whatever extra arrives, you will not enjoy, and it comes with pain (a child, a wife, love). So begin to give. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6478s">01:47:58</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6510s">01:48:30</a></li>
+<li>Enjoyment is only 12 percent of what is yours. When you give to others, an extra 12 percent comes to you as a free gift. Give money, service, time, "make everyone your debtor". In the next life they serve you. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6510s">01:48:30</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6540s">01:49:00</a></li>
+</ul>
+<div class="story">
+<p><b>The merchant's necklace.</b> A rich merchant sits with guests. A servant runs in: the wife's nine-lakh necklace is stolen. He says "all right, look for it, it will turn up". The guests see he is not shaken. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6571s">01:49:31</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6603s">01:50:03</a></p>
+<ul>
+<li>His view: whatever we call "mine" and love hard is what gets stolen or lost. The more "mine", the more is lost. Where "I" is strong, the body is hurt. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6603s">01:50:03</a></li>
+<li>He says even false humility is ego: the hesitant man is proud too. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6635s">01:50:35</a></li>
+<li>The merchant says "God gave, God took, it stayed some days. My son was born and now sits in America, I only remember him. Everything changes." Twenty minutes later the wife finds the necklace, a friend had it. He says fine, keep it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6635s">01:50:35</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6666s">01:51:06</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6696s">01:51:36</a></li>
+<li>Why no celebration? "It will be lost again. I am slowly leaving everything so that leaving the body will not hurt." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6727s">01:52:07</a></li>
+</ul>
+</div>
+<p>His closing line on this: do not look at notes, money is the smallest thing and will come at your feet. Love is the best. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6760s">01:52:40</a></p>
+<p class="op">Opinion: that giving away brings an "extra 12 percent" and servants in the next life is the speaker's claim. Treat it as faith, not as a financial plan.</p>
+</section>
+
+<section id="love">
+<h2>27. A film as a lesson: love chooses the door <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6760s">01:52:40</a></h2>
+<ul>
+<li>The speaker retells a well-known sci-fi film as a Gita. The hero (Arjuna) and his mentor (Krishna). The female lead, Trinity, is shot and dying; she stands for the three gunas (Trinity as satva, rajas, tamas). <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6792s">01:53:12</a></li>
+<li>The hero is given a choice of two doors: one saves her, one saves the world (which he calls moha and maya, attachment and illusion). He picks love: "go there because he loves her". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6822s">01:53:42</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6854s">01:54:14</a></li>
+<li>He also rejects the offer to "hold the whole world". He chooses just one person, from the heart. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6854s">01:54:14</a></li>
+<li>The bullet in her heart; only love reaches the heart; he draws the bullet out as energy and she lives. The speaker says acceptance of yourself and of others as they are is love, and that love is the strongest force. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6885s">01:54:45</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6916s">01:55:16</a></li>
+<li>Below the heart sits death and Pluto; above it, life. He says: seat love, not fear, on the sofa, even for your enemy: "welcome, no enmity, only a settlement of accounts". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6916s">01:55:16</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6949s">01:55:49</a></li>
+</ul>
+<p class="op">Opinion: his reading of the film is his own metaphor and not what the makers said.</p>
+</section>
+
+<section id="elec">
+<h2>28. Thought, emotion, feeling: the "physics" version <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6949s">01:55:49</a></h2>
+<ul>
+<li><b>Question:</b> what are emotion and feeling, and in which body parts? Speaker: emotion is the three lower chakras, creates a magnet. Thought produces electricity. Feeling is the electromagnetic signal, which he links to E = mc squared. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6949s">01:55:49</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6980s">01:56:20</a></li>
+<li>He says feeling goes from the heart chakra at a speed he calls the cube of the speed of light and creates things in the cosmos; emotion comes from the sacral centre. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6980s">01:56:20</a></li>
+<li>Example: in a sad film one friend's stomach gurgles (lower chakras moving), another weeps (empathy, mirror neurons). Emotion arrives, you can hold it. Thought arrives, tell it "go away". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7010s">01:56:50</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7042s">01:57:22</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7073s">01:57:53</a></li>
+<li>If the mind returns, say "go away" again. By the sixth time, he says, it gives up if you keep your patience. That is "pre-will": choice with filtering. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7073s">01:57:53</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7104s">01:58:24</a></li>
+</ul>
+<p class="op">Caution: this is a metaphor mixed with physics terms. The speed and E = mc squared remarks are not real physics and the captions are noisy here. Use it as imagery only.</p>
+</section>
+
+<section id="attention">
+<h2>29. Attention is energy <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7104s">01:58:24</a></h2>
+<div class="lead"><p>"Attention energy is like water: whatever you pay attention to grows." Attention on fear grows fear, on doubt grows doubt, on debt grows debt. This, he says, is your greatest power and what manifests everything. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7135s">01:58:55</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7166s">01:59:26</a></p></div>
+<ul>
+<li>"Whoever you call bad, you meet bad people. Whoever says everything is fine, meets good ones." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7135s">01:58:55</a></li>
+<li>He says if you say "I will die of cancer" you will, but if your attention is "away with it, none dies before death", it heals. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7135s">01:58:55</a></li>
+<li><b>Two job-seekers.</b> One keeps thinking "no job, no job" and gets none. The other plays chess; for half the day his mind is off the job. If he then thinks "I should not miss it", the job comes close, then cancels. If he says "let's see", the job-givers will carry him off in chains. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7166s">01:59:26</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7198s">01:59:58</a></li>
+<li><b>Practice:</b> prepare the thought at night, "cook" it, ask for 100 crore and sleep, then do not ask where it will come from. What would you do with 100 crore? Give it away; next life you are a sultan and wealth falls at your feet. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7229s">02:00:29</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7259s">02:00:59</a></li>
+<li>The universe's rulebook returns what you give eight times over (his claim). "Start leaving now. We talk long, we leave nothing." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7259s">02:00:59</a></li>
+</ul>
+<p class="op">Claims on cancer and money are the speaker's. They are not advice. No one can promise 100 crore, and a person with illness needs a doctor.</p>
+</section>
+
+<section id="qa3">
+<h2>30. Last questions: dreams, repeat offenders, hard work, small things <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7289s">02:01:29</a></h2>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>Speaker's answer</th></tr>
+<tr><td>A dream comes true the next day.</td><td>That is intuition. The mind lures you with true dreams, then gives fearful ones. The one you seat on the sofa is the one that comes. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7289s">02:01:29</a></td></tr>
+<tr><td>Someone keeps hurting me. How do I let go without losing my rights?</td><td>Either cut them off, or become so big that you say "that is how you are". If someone keeps troubling you, the first fault is yours, you are bothered. Leave it to "my friend", God. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7320s">02:02:00</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7351s">02:02:31</a></td></tr>
+<tr><td>Krishna and Rukmini story</td><td>Krishna leaves a meal, then returns: a devotee called, but "he picked up the stone again himself, I returned". The lack is in us, not in God. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7351s">02:02:31</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7382s">02:03:02</a></td></tr>
+<tr><td>Is it better to leave hard work to the lucky?</td><td>Work, no harm. But for whom? He says the real "emperor" is the one who nourishes others; many labour like oxen so someone else enjoys. Think big and God sends you partners. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7443s">02:04:03</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7475s">02:04:35</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7505s">02:05:05</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7536s">02:05:36</a></td></tr>
+<tr><td>Karma versus mehnat (effort)?</td><td>Karma is moving about, an act. Mehnat is stubbornness. Do karma without attachment to fruit, and some effort comes along; but do not be a work-thief. He says the "karma of the head" is feeling and thinking, and the body's effort is separate. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7566s">02:06:06</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7597s">02:06:37</a></td></tr>
+<tr><td>Illness lasting long?</td><td>Change is the law. Accept change and you recover; what lasts without change is sickness: constant rot, constant anger, constant crying. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7536s">02:05:36</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7566s">02:06:06</a></td></tr>
+</table></div>
+<div class="story">
+<p><b>The scratched car.</b> A man whose new car got scratched cried "it hit my chest". The speaker told him his cholesterol would rise if he took it in the heart. The speaker's own three-day-old car got children's scribbles; he told them to write better and they ran. "Whose fate is it? Let go. When you let go, God takes over." <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7658s">02:07:38</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7689s">02:08:09</a></p>
+</div>
+<p><b>Close.</b> Accept your life, use the divine, pray and let go, leave things to ancestors and to sleep, and unchain everyone from the sofa. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7723s">02:08:43</a></p>
+</section>
+<section id="practices">
+<h2>31. Practices the speaker gives, in one place</h2>
+<div class="tablewrap"><table>
+<tr><th>Practice</th><th>What he says to do</th><th>Where</th></tr>
+<tr><td>Accept yourself first</td><td>Say "I am as I am". Then accept the others (wife, child, boss) as they are. The baba's method. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=383s">00:06:23</a></td><td>Section 2</td></tr>
+<tr><td>Stop fighting (un-fighting)</td><td>List where energy leaks: bank, spouse, relatives, God, self. Stop fighting in those places. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=445s">00:07:25</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2320s">00:38:40</a></td><td>Section 3</td></tr>
+<tr><td>Forgive</td><td>Forgive yourself, then others: "he is like that". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=914s">00:15:14</a></td><td>Section 5</td></tr>
+<tr><td>Think big, leave the "how"</td><td>Picture the larger outcome (the villa), ignore doubters, and leave it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1633s">00:27:13</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1727s">00:28:47</a></td><td>Section 7</td></tr>
+<tr><td>Watch thoughts, seat only chosen ones</td><td>Notice each thought before it becomes a feeling. Do not scold it, do not feed it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4119s">01:08:39</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4336s">01:12:16</a></td><td>Sections 12, 16, 17</td></tr>
+<tr><td>Release the people on the sofa</td><td>Ask yourself whom you hate, envy, fear or are angry with, and "send them home". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4648s">01:17:28</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4991s">01:23:11</a></td><td>Sections 18, 19</td></tr>
+<tr><td>Night practice</td><td>No pillow, navel breath, release people, one wish, no "how", sleep. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6014s">01:40:14</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6167s">01:42:47</a></td><td>Section 22</td></tr>
+<tr><td>Invoke a guide or deity</td><td>Call your guru or deity into the mind, state the wish, ask for guidance and ability to enjoy it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5361s">01:29:21</a></td><td>Section 20</td></tr>
+<tr><td>Give from about 40</td><td>Share money, time, service. Say "I leave it to You" and mean no tension, no begging. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6510s">01:48:30</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5765s">01:36:05</a></td><td>Sections 15, 26</td></tr>
+<tr><td>Keep attention on what you want</td><td>Attention grows what it holds. Keep it off fear and debt. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7135s">01:58:55</a></td><td>Section 29</td></tr>
+</table></div>
+<p class="op">These are the speaker's methods. None has been tested here. The sensible parts (acceptance, forgiveness, sleep calm, watching your own thoughts) are low risk. The parts about money, illness and exams should not be relied on.</p>
+</section>
+
+<section id="astro">
+<h2>32. Astrology claims, traditional remedies and beliefs, in plain terms</h2>
+<p class="sub2">This talk has no planet-by-planet teaching. It borrows a few traditional ideas. They are listed here without endorsement, each with its timestamp so you can check the wording.</p>
+<div class="tablewrap"><table>
+<tr><th>Claim or belief</th><th>What he says</th><th>Status</th></tr>
+<tr><td>Prarabdha (fate) and sanchit karma</td><td>About 12 percent of life is fixed from past lives and must be lived: events, house, marriage, thoughts. The rest depends on what you feel. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=661s">00:11:01</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=819s">00:13:39</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1572s">00:26:12</a></td><td>Belief. The 12 and 88 figures are his own and not from any text.</td></tr>
+<tr><td>Fate decides the time of an event</td><td>When the time for a house comes, it will come, and money alone does not make it happen. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1572s">00:26:12</a></td><td>Belief.</td></tr>
+<tr><td>Moon and the menstrual cycle</td><td>The Moon runs a 27 to 29 day cycle; during periods a woman is weak and a tulsi plant she plants may wilt. He notes older rules about not cooking, and says today many do not call it impure. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2480s">00:41:20</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2510s">00:41:50</a></td><td>Claim, not verified. Care: this is also a social-restriction topic. He himself says it is no longer called a sin.</td></tr>
+<tr><td>Ancestors (pitar)</td><td>Feed dogs, crows and cows in their name, with feeling. Pray to them to "leave it to you". Three generations share DNA. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5673s">01:34:33</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5704s">01:35:04</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5735s">01:35:35</a></td><td>Traditional practice. The DNA remark is his claim.</td></tr>
+<tr><td>Chakras and aura</td><td>An awake chakra means a strong aura. Blocked lower chakras shrink the aura. Emotion sits in the lower three chakras, feeling in the heart. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3315s">00:55:15</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6949s">01:55:49</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6980s">01:56:20</a></td><td>Yogic and New Age belief, not verified.</td></tr>
+<tr><td>Nadis</td><td>Pingala (hot, right), ida (cool, left), sushumna (centre). <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6229s">01:43:49</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6259s">01:44:19</a></td><td>Tradition. A full class exists on this per him.</td></tr>
+<tr><td>Rebirth and "debtors"</td><td>People you owe money from a past life will return as friends and take it. In the next life those you gave to serve you. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=661s">00:11:01</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6510s">01:48:30</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=6540s">01:49:00</a></td><td>Belief.</td></tr>
+<tr><td>Praying to your deity</td><td>You must take on the deity's character for the prayer to be heard. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5704s">01:35:04</a></td><td>His view.</td></tr>
+</table></div>
+<div class="box warn">
+<p><b>Cautions.</b> Several claims touch health, fertility and money: illness from held hate, cancer from fear, healing by attention, surgical success tied to the surgeon's feeling, weight tied to belief, a wealth from "pre-living". These are claims by the speaker, and the video gives no evidence. Nothing here is medical, legal or financial advice. Please do not stop treatment, study or paying debts because of it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=4025s">01:07:05</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=5453s">01:30:53</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=7135s">01:58:55</a></p>
+</div>
+</section>
+
+<section id="terms">
+<h2>33. Words used in this talk</h2>
+<div class="tablewrap"><table>
+<tr><th>Word</th><th>Meaning as used by the speaker</th></tr>
+<tr><td>Munna</td><td>His pet name for the mind (man). Innocent, greedy and tricky. Also called "Barbarik" for how it flips. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=600s">00:10:00</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1258s">00:20:58</a></td></tr>
+<tr><td>Swayam</td><td>The self, the calm witness. Breath and body upkeep run on it. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=3375s">00:56:15</a></td></tr>
+<tr><td>Sofa</td><td>Your attention. Whatever sits there is felt and then built. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2665s">00:44:25</a></td></tr>
+<tr><td>Setting (settling) / jugaad</td><td>A knack of working things out. Here: getting the mind to settle and let go, so that things arrange themselves. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=507s">00:08:27</a> <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1320s">00:22:00</a></td></tr>
+<tr><td>Pre-living (pre-leaving)</td><td>Feeling a result before it happens. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=2911s">00:48:31</a></td></tr>
+<tr><td>Manifestation</td><td>"I wanted it and it happened". <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=134s">00:02:14</a></td></tr>
+<tr><td>Sajjan / durjan / sant</td><td>Good person, bad person, saint (his sense, section 9). <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1917s">00:31:57</a></td></tr>
+<tr><td>Prarabdha, sanchit karma</td><td>Fated and stored karma. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=661s">00:11:01</a></td></tr>
+<tr><td>Vikaras</td><td>Six faults: lust, anger, greed, attachment, ego, jealousy; he adds fear. <a class="ts" href="https://www.youtube.com/watch?v=MRQ1mYAu5B8&amp;t=1414s">00:23:34</a></td></tr>
+</table></div>
+</section>
+
+
+
+</main>
+<script src="../assets/read.js"></script>
+</body>
+</html>
