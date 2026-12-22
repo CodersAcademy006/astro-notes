@@ -1,0 +1,41 @@
+from diagrams import box,arr,lab,fig
+def d_loop():
+    s=box(90,8,240,40,['First command, in the inner mind','(often given without noticing)'],'b')+arr(210,48,210,66)
+    s+=box(90,66,240,40,['Subconscious takes it as the order'],'n')+arr(210,106,210,124)
+    s+=box(90,124,240,40,['Mind sends the body to act'],'n')+arr(210,164,210,182)
+    s+=box(90,182,240,40,['Life delivers the same thing'],'g')
+    s+=box(10,244,400,52,['Body-only work (retreat, rules, rituals)','touches the last two boxes, not the first'],'r')
+    return fig(306,s,'The speaker\'s model: the first command decides the result, and the body only carries it out.','Flowchart of the first command leading to the life result')
+def d_arrive():
+    s=box(110,8,200,40,['Same trip abroad'],'b')+arr(160,48,100,76)+arr(260,48,320,76)
+    s+=box(10,76,190,66,['Inner command:','"I will take any blow,','wash dishes if I must"'],'r')+box(220,76,190,66,['Inner command:','"I will set up a','business with ease"'],'g')
+    s+=arr(105,142,105,166)+arr(315,142,315,166)
+    s+=box(10,166,190,52,['Dishwashing job,','shared basement'],'r')+box(220,166,190,52,['Business set up,','like buying golgappa'],'g')
+    return fig(228,s,'Two people on the same journey, two commands, two lives (the speaker\'s example).','Comparison of two inner commands and their outcomes')
+def d_resto():
+    s=box(110,8,200,40,['You place the first order'],'b')+arr(210,48,210,66)
+    s+=box(60,66,300,40,['Is it available here?'],'b')
+    s+=arr(130,106,90,134)+arr(290,106,320,134)+lab(100,126,'no','end')+lab(310,126,'yes','start')
+    s+=box(10,134,190,64,['Ask the cosmos to lead you','to a place that has it'],'g')+box(220,134,190,64,['The kitchen starts','the dosa'],'n')
+    s+=arr(315,198,315,220)
+    s+=box(60,220,300,52,['Change your mind?','Replace it: "idli too, dosa to someone else"'],'g')
+    s+=arr(210,272,210,294)+box(60,294,300,40,['Never just cancel. Changing has a price.'],'r')
+    return fig(344,s,'The restaurant model of commands, as the speaker tells it.','Flowchart of the dosa and sugarcane juice order model')
+def d_shiva():
+    s=box(10,10,190,70,['SHIVA','energy at rest','seed in a packet','battery, not yet used'],'b')+box(220,10,190,70,['PARVATI (prakriti)','the same energy moving','seed grown to a tree','the mind in action'],'g')
+    s+=arr(200,45,220,45)+lab(210,100,'one thing, two states')
+    s+=box(60,118,300,40,['Moving cosmic energy is what he calls the mind'],'n')
+    return fig(168,s,'Shiva and Parvati as one energy, still or moving (the speaker\'s explanation).','Diagram of Shiva as still energy and Parvati as moving energy')
+def d_cancel():
+    s=box(90,8,240,40,['Life is stuck on an old command'],'r')+arr(210,48,210,66)
+    s+=box(90,66,240,40,['Stop blaming people and fate'],'b')+arr(210,106,210,124)
+    s+=box(90,124,240,40,['Admit: "this was my first command"'],'b')+arr(210,164,210,182)
+    s+=box(90,182,240,40,['Old command dissolves (healing)'],'g')+arr(210,222,210,240)
+    s+=box(90,240,240,40,['Give a new command that replaces it'],'g')
+    return fig(290,s,'How the speaker says an old command is cancelled: realise it was yours, then replace it.','Flowchart for cancelling an old command')
+def d_baby():
+    s=box(110,8,200,40,['Worry: baby wets the bed'],'r')+arr(160,48,100,76)+arr(260,48,320,76)
+    s+=box(10,76,190,64,['Try to tell the','sleeping child','(no use)'],'r')+box(220,76,190,64,['Tell your own mind:','"wake me when the baby','is about to pass urine"'],'g')
+    s+=arr(315,140,315,164)+box(220,164,190,52,['Mother wakes in time,','picks the baby up'],'g')
+    return fig(226,s,'The speaker\'s sample mind exercise: give the command to your own mind. No test of the result is offered.','Flowchart of the bedwetting mind exercise')
+D=dict(loop=d_loop(),arrive=d_arrive(),resto=d_resto(),shiva=d_shiva(),cancel=d_cancel(),baby=d_baby())
