@@ -1,0 +1,78 @@
+{
+ "vid": "MRQ1mYAu5B8",
+ "title": "The Art of Leaving",
+ "len": "132",
+ "sub": "Complete notes on a talk by Brajesh Gautam, The Anchor Of Life. How to let go, why the mind will not, the sofa image for thoughts, and the night practice.",
+ "desc": "Notes on The Art of Leaving (Chhod Dene Ki Kala) by Brajesh Gautam: acceptance, forgiveness, thought and feeling, manifestation, stories, practices and Q&A, with video timestamps.",
+ "sections_dir": "art-of-leaving_sections",
+ "diagrams_module": "art-of-leaving_diagrams.py",
+ "out": "../docs/notes/art-of-leaving.html",
+ "points": [
+  [
+   "Fighting wastes the energy you need.",
+   "The opening story: a man changed after a baba simply accepted him, and he then stopped fighting his wife, bank and God."
+  ],
+  [
+   "The speaker's 12 / 88 model.",
+   "About 12 percent of life is fixed (his figure). The rest depends on which thoughts you feel."
+  ],
+  [
+   "Thoughts are guests, the sofa is your attention.",
+   "The one you seat becomes a feeling, and the body and life build it."
+  ],
+  [
+   "Control the thought, not the anger.",
+   "Fighting the mind makes it stronger. Observation has to come before the reaction."
+  ],
+  [
+   "Think big, leave the how.",
+   "Two men with a house due: one pictures a bedroom, one a villa. The picture sets the size."
+  ],
+  [
+   "Night practice.",
+   "No pillow, navel breath, release people from the mind, hold one wish, sleep."
+  ],
+  [
+   "Give after about 40.",
+   "Stages of life say start letting go. The necklace story shows the attitude."
+  ],
+  [
+   "Opinions and claims are marked.",
+   "Health, money and astrology remarks are his beliefs, listed in a plain section with cautions."
+  ]
+ ],
+ "puts": [
+  [
+   "<div class=\"three\">\n<div class=\"card prob\"><h4>Problem</h4><p>Energy is spent",
+   "loop"
+  ],
+  [
+   "<ul>\n<li><b>The finger image.",
+   "split"
+  ],
+  [
+   "<ul>\n<li><b>Prarabdha cases.",
+   "layers"
+  ],
+  [
+   "<div class=\"tablewrap\"><table>\n<tr><th>Type</th>",
+   "types"
+  ],
+  [
+   "<div class=\"tablewrap\"><table>\n<tr><th>Step</th>",
+   "chain"
+  ],
+  [
+   "<ul>\n<li>Seeing the tree in the seed",
+   "stages"
+  ],
+  [
+   "<ul>\n<li>A man, a woman, the sun",
+   "rice"
+  ],
+  [
+   "<h3>The practice, in his order",
+   "sleep"
+  ]
+ ]
+}
