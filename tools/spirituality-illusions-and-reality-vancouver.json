@@ -1,0 +1,74 @@
+{
+ "vid": "QA-g2qzsNvY",
+ "title": "Illusions and Reality of Spirituality: God, Hypnosis and Self-Realization (Vancouver)",
+ "len": "94",
+ "sub": "Notes on a talk by Brajesh Gautam, The Anchor Of Life, recorded in Vancouver: why the lottery never lands, the rubber pipe of fate, forgiveness, the energy body, gurus and letting go.",
+ "desc": "Complete notes on a Vancouver talk by Brajesh Gautam on spirituality, God, hypnosis and self-realization: key teachings, stories, practices, Q&A, with the speaker's opinions marked and video timestamps.",
+ "sections_dir": "spirituality-illusions-and-reality-vancouver_sections",
+ "diagrams_module": "spirituality-illusions-and-reality-vancouver_diagrams.py",
+ "out": "../docs/notes/spirituality-illusions-and-reality-vancouver.html",
+ "points": [
+  [
+   "The lottery is an illusion.",
+   "He says nobody became rich in a day. Behind each win is a long story and, in his belief, a bank balance of many births."
+  ],
+  [
+   "Fate is a rubber pipe.",
+   "He says about 12 percent is fixed. Fighting it stretches it, then it throws you back. Turning with it brings ease. This is his framework."
+  ],
+  [
+   "Religion as hypnosis, his opinion.",
+   "Chanting, bribes to God and fear of sin keep people in a loop. He still says to understand God and not simply drop faith."
+  ],
+  [
+   "Sins wash through observation and real forgiveness.",
+   "Ask the person you hurt. The hardest forgiveness is of yourself. Watch a thought and let go of it."
+  ],
+  [
+   "Two bodies.",
+   "Things come from effort and doctors. God, he says, works on the energy body: peace, love, the power to enjoy."
+  ],
+  [
+   "Karela first, paneer later.",
+   "Take the bitter early and the sweet comes. Eat the bitter with relish. A teaching story, not a rule."
+  ],
+  [
+   "Find a guide who suits you.",
+   "He stresses checking qualifications and warns that a guru offering only dreams is worthless. Treat the tough-guru stories with care."
+  ],
+  [
+   "Practice he gives: morning thanks.",
+   "Say thank you for the breath, drop the questions, do not argue or suspect, and celebrate what you got."
+  ]
+ ],
+ "puts": [
+  [
+   "<div class=\"tablewrap\"><table>\n<tr><th>The hypnosis</th>",
+   "hypno"
+  ],
+  [
+   "<h3>Example: the insult {{t:00:05:16}}</h3>",
+   "forgive"
+  ],
+  [
+   "<div class=\"three\">\n<div class=\"card prob\"><h4>The belief</h4>",
+   "pipe"
+  ],
+  [
+   "<div class=\"box\">\n<h4>The child and the suitcase",
+   "ask"
+  ],
+  [
+   "<div class=\"tablewrap\"><table>\n<tr><th></th><th>Physical body</th>",
+   "bodies"
+  ],
+  [
+   "<h3>Quota and the thali: karela first, paneer later {{t:00:32:59}}</h3>",
+   "karela"
+  ],
+  [
+   "<div class=\"three\">\n<div class=\"card prob\"><h4>Question</h4><p>How will I get a guru",
+   "guru"
+  ]
+ ]
+}
