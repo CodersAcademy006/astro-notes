@@ -1,0 +1,62 @@
+{
+ "vid": "35ZTYtXiSbU",
+ "title": "Numerology Conclusion",
+ "len": "126",
+ "sub": "Complete notes on ASAP Ep. 17 by Brajesh Gautam, The Anchor Of Life. Numbers 1 to 9 as planets, friend and enemy pairs, start and total numbers, and how to adjust name, phone, house and car numbers.",
+ "desc": "Complete notes on ASAP Ep. 17, Numerology Conclusion by Brajesh Gautam: each number as a planet, family and partner pairs, start versus total number, phone, car, house and name corrections, with video timestamps.",
+ "sections_dir": "numerology-conclusion-asap-ep17_sections",
+ "diagrams_module": "numerology-conclusion-asap-ep17_diagrams.py",
+ "out": "../docs/notes/numerology-conclusion-asap-ep17.html",
+ "points": [
+  [
+   "Numerology is first aid.",
+   "A rough X-ray of nature. The birth chart is the MRI, and it comes next."
+  ],
+  [
+   "Each number is a planet.",
+   "1 Sun, 2 Moon, 3 Jupiter, 4 Rahu, 5 Mercury, 6 Venus, 7 Ketu, 8 Saturn, 9 Mars, 0 Pluto."
+  ],
+  [
+   "Same number twice doubles the weakness.",
+   "Two 1s clash, two 2s cry, two 9s fight. Partners need friendly numbers."
+  ],
+  [
+   "Start number and total number are two phases.",
+   "6 to 1 is fun first and duty later. 8 starts with struggle."
+  ],
+  [
+   "Find the missing number.",
+   "Bring it into phone, house, car and name, if it is not an enemy of your own numbers."
+  ],
+  [
+   "Insert a friend between two enemies.",
+   "A 5 or 3 between clashing numbers. Dots, dashes and one extra letter change a total."
+  ],
+  [
+   "Avoid repeated digits and many zeros.",
+   "Zero wakes Pluto, which exploits or explodes. These are the speaker's beliefs, not tested facts."
+  ]
+ ],
+ "puts": [
+  [
+   "<h3>The number to planet key",
+   "key"
+  ],
+  [
+   "<div class=\"tablewrap\"><table>\n<tr><th>Number</th><th>Best friends</th>",
+   "pairs"
+  ],
+  [
+   "<div class=\"box\">\n<h3>Worked date",
+   "journey"
+  ],
+  [
+   "<p class=\"sub2\">He uses a fictional name (Mona)",
+   "fix"
+  ],
+  [
+   "<div class=\"tablewrap\"><table>\n<tr><th>Ending or total</th>",
+   "phone"
+  ]
+ ]
+}
