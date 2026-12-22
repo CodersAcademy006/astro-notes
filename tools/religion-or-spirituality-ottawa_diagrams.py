@@ -1,0 +1,41 @@
+from diagrams import box,arr,lab,fig
+def d_three():
+    s=box(5,8,130,76,['ASTROLOGY','knows the road map','works on body and','worldly life'],'b')+box(145,8,130,76,['SPIRITUALITY','accepts the map','works on the','energy body'],'g')+box(285,8,130,76,['RELIGION','principles and a','community, not','spirituality (his view)'],'r')
+    for x in (70,210,350): s+=arr(x,84,x,106)
+    s+=box(5,106,130,64,['Needs action','(karma)'],'n')+box(145,106,130,64,['Needs grace','(hand of God)'],'n')+box(285,106,130,64,['Teaches a way','of living'],'n')
+    return fig(180,s,'The speaker\'s three-way split, as he states it in the talk. The religion box is his opinion.','Three columns comparing astrology, spirituality and religion')
+def d_roadmap():
+    s=box(110,8,200,40,['Past-life karma (prarabdh)'],'b')+arr(210,48,210,66)
+    s+=box(90,66,240,40,['Fixed road map: turns you cannot skip'],'b')+arr(210,106,210,124)
+    s+=box(90,124,240,40,['This life: new mind, new conditioning'],'n')+arr(210,164,210,182)
+    s+=box(90,182,240,40,['Clash: you hit the divider, life beats you'],'r')
+    s+=arr(130,222,80,250)+arr(290,222,340,250)
+    s+=box(5,250,190,70,['Remedy or gem','reduces the problem,','map unchanged'],'g')+box(225,250,190,70,['Acceptance','no complaint, no comparison'],'g')
+    return fig(330,s,'Problem, cause, solution as the speaker gives it: the map is fixed, the clash is the pain, remedy and acceptance soften it.','Flowchart from past karma to road map to clash to remedy and acceptance')
+def d_seeker():
+    s=box(110,8,200,36,['Life stops working'],'r')+arr(210,44,210,60)
+    s+=box(110,60,200,36,['Change God, temple, church'],'n')+arr(210,96,210,112)
+    s+=box(110,112,200,36,['Go to a priest or scholar'],'n')+arr(210,148,210,164)
+    s+=box(110,164,200,36,['Go to an astrologer'],'b')+arr(210,200,210,216)
+    s+=box(60,216,300,52,['"Tell me what is written for me"','the speaker: a defeated person who tried everything'],'b')+arr(210,268,210,284)
+    s+=box(110,284,200,36,['Spirituality: acceptance'],'g')
+    return fig(330,s,'The seeker\'s path, as the speaker describes it, ending in acceptance.','Flowchart of a seeker moving from God to priest to astrologer to acceptance')
+def d_wantneed():
+    s=box(5,8,190,56,['WANT','"I desire, I care"'],'r')+box(225,8,190,56,['NEED','automatic, I do not care'],'g')
+    s+=box(5,84,190,64,['Examples of need:','breath, food, sleep,','thirst, blinking'],'n')+arr(320,64,320,84)
+    s+=box(225,84,190,64,['Fits: astrology via body','spirituality via mind'],'b')
+    s+=arr(100,64,100,84)
+    s+=box(30,168,360,52,['The art: turn every want into a need','test: if a Mercedes arriving would change you, it was a want'],'g')
+    return fig(230,s,'Want versus need, the central practice of the talk. The test is the speaker\'s bicycle and Mercedes example.','Diagram comparing want and need with the test')
+def d_quota():
+    s=box(110,8,200,36,['You want 100 dollars'],'b')+arr(210,44,170,70)+arr(210,44,250,70)
+    s+=box(10,70,190,64,['Chase and fight','you get about 90','(fighting your past)'],'r')+box(220,70,190,64,['Learn want to need','you may get 110'],'g')
+    s+=box(60,154,300,52,['Five-bedroom test','nobody gets exactly what they asked'],'n')
+    return fig(216,s,'The speaker\'s fixed-quota idea. The figures are his illustration, not a measurement.','Diagram showing chasing gives less and letting go gives more')
+def d_vessel():
+    s=box(5,8,190,56,['Vessel full of "I"s','garbage, conditioning'],'r')+box(225,8,190,56,['Empty vessel','clean, no claim'],'g')
+    s+=arr(100,64,100,90)+arr(320,64,320,90)
+    s+=box(5,90,190,64,['Guru cannot enter','"clean it first"'],'n')+box(225,90,190,64,['Guru finds you','(the speaker\'s claim)'],'g')
+    s+=box(30,174,360,52,['Test of a fake guru: begs you not to go','Test of a real one: does not need you'],'b')
+    return fig(236,s,'Why the speaker says the guru finds the empty vessel. The tests are his opinion and not a general rule.','Diagram of full versus empty vessel and the guru')
+D=dict(three=d_three(),roadmap=d_roadmap(),seeker=d_seeker(),wantneed=d_wantneed(),quota=d_quota(),vessel=d_vessel())
