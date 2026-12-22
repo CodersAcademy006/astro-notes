@@ -1,0 +1,66 @@
+{
+ "vid": "0L6tdBCOIl8",
+ "title": "Karma, Astrology and the Universe: San Francisco Talk",
+ "len": "64",
+ "sub": "Notes on a spiritual talk in San Francisco by Brajesh Gautam, The Anchor Of Life. Key teachings, stories, practices, audience questions, and a plain list of the astrology claims.",
+ "desc": "Notes on Karma, Astrology and the Universe, a spiritual talk in San Francisco by Brajesh Gautam: doubt your doubt, the empty mind, release practice, talking to the mind, audience Q&A, with video timestamps.",
+ "sections_dir": "karma-astrology-universe-san-francisco_sections",
+ "diagrams_module": "karma-astrology-universe-san-francisco_diagrams.py",
+ "out": "../docs/notes/karma-astrology-universe-san-francisco.html",
+ "points": [
+  [
+   "Assume you are wrong.",
+   "In every trouble, look for your own stain first, then clean it or ask a guru or friend."
+  ],
+  [
+   "Doubt your doubt.",
+   "The speaker says limited knowledge makes us feel sure. Widen the mind toward wisdom and intuition."
+  ],
+  [
+   "An empty mind attracts.",
+   "His vacuum idea: clear grudges, pride and old junk, and answers and chances arrive."
+  ],
+  [
+   "Write, burn, breathe back.",
+   "Seven days of writing complaints, burning the pages, and giving the energy back to the cosmos."
+  ],
+  [
+   "Talk to your mind, do not order it.",
+   "Ask it to show the way, never to harm or to say no, and keep practising."
+  ],
+  [
+   "Unasked help is a transaction (his opinion).",
+   "He says you buy the other person's sorrow. Opinion only, weigh it against ordinary kindness."
+  ],
+  [
+   "Few astrology claims.",
+   "The talk is mostly philosophy. Section 15 lists every astrology claim, none of them verified."
+  ]
+ ],
+ "puts": [
+  [
+   "<ul>\n<li><b>Why \"manifesting\" people",
+   "vacuum"
+  ],
+  [
+   "<ul>\n<li><b>A friend who hears",
+   "stain"
+  ],
+  [
+   "<ol>\n<li><b>Write for seven days",
+   "release"
+  ],
+  [
+   "<ol>\n<li>A poor man",
+   "trade"
+  ],
+  [
+   "<ul>\n<li><b>Ask, do not order",
+   "mind"
+  ],
+  [
+   "<div class=\"tablewrap\"><table>\n<tr><th>Claim</th>",
+   "pathway"
+  ]
+ ]
+}
