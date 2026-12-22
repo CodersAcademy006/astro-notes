@@ -1,0 +1,58 @@
+{
+"vid": "drcbqjwieNg",
+"title": "Introduction to Numerology (ASAP Ep. 16)",
+"len": "113",
+"sub": "Complete notes on ASAP Ep. 16 by Brajesh Gautam, The Anchor Of Life. Numbers 1 to 10 as planets, name and date of birth totals, compatibility, phone and house numbers.",
+"desc": "Complete notes on ASAP Ep. 16, Introduction to Numerology (Ank Jyotish) by Brajesh Gautam: planet numbers, moolank and bhagyank, name numbers, compatibility, house numbers, with video timestamps.",
+"sections_dir": "introduction-to-numerology-asap-ep16_sections",
+"diagrams_module": "introduction-to-numerology-asap-ep16_diagrams.py",
+"out": "../docs/notes/introduction-to-numerology-asap-ep16.html",
+"points": [
+[
+"Each number is a planet.",
+"1 Sun, 2 Moon, 3 Jupiter, 4 Rahu, 5 Mercury, 6 Venus, 7 Ketu, 8 Saturn, 9 Mars, 10 Pluto."
+],
+[
+"Judge a planet through its helper.",
+"That is why the number order is shuffled: Mercury is read via the Moon, Venus via Jupiter."
+],
+[
+"Moolank and bhagyank both count.",
+"A 6 and 3 clash is eased by a name total of 5, friend of both."
+],
+[
+"Names change behaviour, not fate.",
+"The Mona example: 8 to 9 with one extra letter. The chart still has the final say."
+],
+[
+"Phone and house numbers are read the same way.",
+"Ending digits, zero as Pluto, door numbers, and dash, dot and oblique tweaks."
+],
+[
+"Birthday shift for troubled families.",
+"Celebrate two days before or after (speaker's custom, not a protection)."
+],
+[
+"Chart first.",
+"Numbers in the 6th, 8th or 12th of your chart are negative for you, whatever the number."
+]
+],
+"puts": [
+[
+"<div class=\"tablewrap\"><table>\n<tr><th>Number</th><th>Planet</th>",
+"map"
+],
+[
+"<div class=\"three\">\n<div class=\"card prob\"><h4>Problem</h4><p>A chart shows Mercury",
+"check"
+],
+[
+"<div class=\"tablewrap\"><table>\n<tr><th>Step</th><th>Working</th>",
+"name"
+],
+[
+"<div class=\"tablewrap\"><table>\n<tr><th>Step</th><th>Example and result</th>",
+"house"
+]
+]
+}
