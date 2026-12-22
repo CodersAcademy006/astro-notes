@@ -1,0 +1,12 @@
+{"vid":"uhYOXeKFuLw","title":"Ask, Explore and Understand: Spiritual Q&A in Toronto","len":"92",
+"sub":"Notes on a live spiritual Q&A by Brajesh Gautam in Toronto: grace, letting go, giving, practices and every question asked, with video timestamps.",
+"desc":"Complete notes on Ask, Explore and Understand, a spiritual Q&A with Brajesh Gautam in Toronto: key teachings, each question and answer, practices, and astrology claims marked as opinion, with timestamps.",
+"sections_dir":"ask-explore-understand-toronto_sections","diagrams_module":"ask-explore-understand-toronto_diagrams.py","out":"../docs/notes/ask-explore-understand-toronto.html",
+"points":[["Grace is free.","The speaker's image: the cosmos is a gardener who only gives water and breath. Rules and bargaining dilute it (his view)."],
+["Let go of the problem.","Holding a worry keeps it alive. Being blank in the present breaks a loop."],
+["Bundle exercise.","Accept your troubles, tie them in a mental bundle, throw it, and tell your mind you did. A yellow box at home is the practical version."],
+["Give secretly, and only when asked.","He says unasked help moves the other person's pain to you. This is his opinion."],
+["Work on yourself first.","Be content, thank daily, do not compare or complain, and still do your duty."],
+["Watch your attention.","Keep asking where your attention is and what your mind is thinking."],
+["Astrology claims are plain and unverified.","Neptune, Venus signs, dashas, gemstones and evil eye remedies are listed with timestamps and not endorsed."]],
+"puts":[["<h3>Key teachings in this opening","garden"],["<div class=\"three\">\n<div class=\"card prob\"><h4>Problem</h4>","loop"],["<div class=\"three\">\n<div class=\"card prob\"><h4>Claim</h4>","give"],["<div class=\"box\">\n<ol>","bundle"],["<div class=\"tablewrap\"><table>\n<tr><th>Practice</th>","path"]]}
